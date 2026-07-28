@@ -1,0 +1,1943 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff7aa2" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkpFTuOBruW3peS9nOWPsCDCtyDlrabkuaDlt6XkvZznlJ/mtLsiLCAic2hvcnRfbmFtZSI6ICJKRU7lt6XkvZzlj7AiLCAiZGVzY3JpcHRpb24iOiAi5a2m5Lmg44CB5bel5L2c44CB55Sf5rS75LiJ5ZCI5LiA5Y+v54ix5bel5L2c5Y+wIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmZmY1ZjgiLCAidGhlbWVfY29sb3IiOiAiI2ZmN2FhMiIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQVlBQUFBOXpRWXlBQUFGd1VsRVFWUjRuTzNkWFk3VVJoaUY0VXFVZFlIWUFOZElhTVErd3ZVc1pFQ1J1TTRHRU5rWXVVa3Jwc2QybCswcSs1eFQ3M09GWnNqZy9yNDNSZjh4ODl2UFA3LzhMRUNJMzYrK0FLQWxna1lVZ2tZVWdrWVVna1lVZ2thVVAxWS8rK0h0U1pjQmJQRHR4K0tuT0tFUmhhQVJaZjB1eDlUS01ROTBWM24zbHhNYVVRZ2FVUWdhVVFnYVVRZ2FVUWdhVVFnYVVlcWZoMWIxL1BUNlk1Ky9ubjhkanVabVY0cjEvSHlEWGxyRzlIUEdpK2xxYlhiVHp4dk96L011eDZPRmJQMTlJOWt5RThQNStRVzlkY2lHUytsbXp5ek01dWNWOU43aG1pMmxpeU16TUpxZlQ5QkhoMnEwbE9aYTNIYVQrWGtFM1dxWUprdHBxdVZ0TnBpZlI5QkFKZjJnVzU4S0JxZE1NejF1cS9qOGZKK0hubnI1L3YrdlA3Mjc3am9jaGMxTys0UitkQnE4ZlA5MUlVc2YyL3AxRS9TYVhjM1h2cEIyMEdzZURiNW1NYU1LbnAxdTBMMVBBZUZUNXJBemJwdm8vSFNEWGxON2doaWZOTjJFenk3alFhR0tJNmVXNFJ1QkZHa0d2UmJHMXBQajVmdnlvL2ZucC8waG5mRjBZdXZJVzg1T2xHYlFpcTY0ejNqL1o5WUVmdVoxSGprUU9pSG9OV29QZktiWEl4YVNDcThIaFhzZnFHejk3NTZmOUdLK3QvVWF6NXJkeFRpaHA5UWpubVA4cjB0NjBBdjY3S2djSTU2VGNqc084cnJMQVQxaS95TVJOS0lRTktJUU5LS01FYlRacTExZGZIbzN4Qnp5Z3g1Z2ladUV6eU03NlBEbDdSWThsOXlnZzVmV1JPaDh2SUt1WFVMb3NwcXJtWlBaTEwyQ3JtRzJnTXVGelNzcjZMRGxuQ1pvYm41Qkx3MC9hQ21YbUp1ZjRVejlncDVqT0hoSkFYUDBESG82K0lBbFNMbk5zM2F1WW05YjFRdDZ5NENJdVEvanVlb0ZYY3Q0Nk9qSE4yaGdCa0VqQ2tGalA3RUhoS1dvQmkwNEtIalFEQnJZaWFBUlJUZG83blpvRTkyUGJ0REFEdHBCaTU0Q3d4UGVpM2JRd0VZRWpTZ0VqU2phUVl0OTN6VDhSM2d2MmtFREd4RTBvdWdHTGZ6WEdvcnNmblNEQm5ZZ2FFUWhhRVRSK3hrcnBaeDYvK3pqbS9ldlB2YlhQMytmOXVjZmNmbTFDLzZjd3FGUDZMa2cxajZ1eFBuYWV4bzI2RWVMVnc3RCtkcDdHekxvMm9Vcmh1Rjg3V2NZTHVpdGkxWUt3L25hejZJWHRPZ1Q5bGdndGkrOW9JRURDQnBSQ0JwUkNCcFJoZ3Q2Nnl0cFNxOGFPbC83V1lZTHVwVDZSU3NHNFh6dFp4Z3k2RkllTDF3NUNPZHI3MjNZb0V0WlhyeERFTTdYM3BQbXUrMU8xRDJBKzNlak5Yd2hZdlI0NXd3ZmREZExiNnU4ZlZ6c0ZiWVVROS9sNktibVBjSmk3eU5PUWRDSVF0Q3RiVGw1T2FXYkkyaEUwUXVhVTh1TDJMNzBnZ1lPSU9qV3Rqd2R4MU4zelJFMG9oQjBEelVuTDZkekY1cEJpejNRV0xMNmoxQ2ZuK2FqWGZwNHpkZFVJN2duWHZvKzZEN0FWKyt2cURpSnJTSVdSOUFIM01mNzhjMzdYK0pjZXZQUTVkL0NLeGhCTnpTTjhqN3V0ZCtMZG5TRC92elYrb0hUM09rZEZiSGcvZWRTVkI4VUJvcUtXUmhCSTRwMjBLSi9yUTFQZUMvYVFRTWI2UWN0ZkJvTVNYd2Yra0VERzNnRUxYNHFETU5nRHg1QkE1Vjhnalk0SGFLWnpOOG5hS0NDVjlBbXAwUWNvN2w3QlEwODRCZTAwV2tSd1d6ZWZrR1hZamRrVzRaejlneTZGTXRoV3pHZHIyL1F3QXp2b0UxUEVYbkdjL1VPdWhUcjRVc3luNmQvMEtYWUwwRkd3Qnd6Z2k0bFlobVhDcGxmVHRDbHhDemxkRUZ6eXdxNmxLamxuQ0pzWG5sQmx4SzNwRzRDNTVRWmRDbVJ5Mm9xZEQ2NVFaY1N1N1REZ3VlU0hYUXAwY3ZiSlh3ZXV0OEtyQ1YrMkdWOHlEZjVKL1RVSUV0OVphRGJQVmJRcFF5MTNGTEtjTGQzakxzYzkwYTRDekpZeURkakJuMlRHUGFnSWQrTUhmUk5RdGlEaDN4RDBGT09ZUlB5THdoNmprUFloRHlMb05kTW8xR0ltNGdmSXVoYTl6R2RFVGdCYjBiUWU4M0ZkaVJ5NG0yQ29Gc2l5c3VOOTBvaG9oRTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG9oQTBvaEEwb2hBMG90Ui9zOFlQYnp0ZUJ0QUdKelNpRURTaXJOL2wrUGJqcE1zQTJ1Q0VSaFNDUmhTQ1JoU0NSaFNDUmhTQ1JwUi9BY1VwVGw2b1EvbS9BQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE4MHgxODAiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkifV19" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFwUlEQVR4nO3dXY7URhiF4UqUdYHYANdIaMQ+wvUsZECRuM4GENkYuUkrpsd2l+0q+5xT73OFZsjg/r43Rf8x89vPP7/8LECI36++AKAlgkYUgkYUgkYUgkYUgkaUP1Y/++HtSZcBbPDtx+KnOKERhaARZf0ux9TKMQ90V3n3lxMaUQgaUQgaUQgaUQgaUQgaUQgaUeqfh1b1/PT6Y5+/nn8djuZmV4r1/HyDXlrG9HPGi+lqbXbTzxvOz/Mux6OFbP19I9kyE8P5+QW9dciGS+lmzyzM5ucV9N7hmi2liyMzMJqfT9BHh2q0lOZa3HaT+XkE3WqYJktpquVtNpifR9BAJf2gW58KBqdMMz1uq/j8fJ+Hnnr5/v+vP7277jochc1O+4R+dBq8fP91IUsf2/p1E/SaXc3XvpB20GseDb5mMaMKnp1u0L1PAeFT5rAzbpvo/HSDXlN7ghifNN2Ezy7jQaGKI6eW4RuBFGkGvRbG1pPj5fvyo/fnp/0hnfF0YuvIW85OlGbQiq64z3j/Z9YEfuZ1HjkQOiHoNWoPfKbXIxaSCq8HhXsfqGz9756f9GK+t/Uaz5rdxTihp9QjnmP8r0t60Av67KgcI56TcjsO8rrLAT1i/yMRNKIQNKIQNKKMEbTZq11dfHo3xBzygx5giZuEzyM76PDl7RY8l9ygg5fWROh8vIKuXULospqrmZPZLL2CrmG2gMuFzSsr6LDlnCZobn5BLw0/aCmXmJuf4Uz9gp5jOHhJAXP0DHo6+IAlSLnNs3auYm9b1Qt6y4CIuQ/jueoFXct46OjHN2hgBkEjCkFjP7EHhKWoBi04KHjQDBrYiaARRTdo7nZoE92PbtDADtpBi54CwxPei3bQwEYEjSgEjSjaQYt93zT8R3gv2kEDGxE0ougGLfzXGorsfnSDBnYgaEQhaETR+xkrpZx6/+zjm/evPvbXP3+f9ucfcfm1C/6cwqFP6Lkg1j6uxPnaexo26EeLVw7D+dp7GzLo2oUrhuF87WcYLuiti1YKw/naz6IXtOgT9lggti+9oIEDCBpRCBpRCBpRhgt66ytpSq8aOl/7WYYLupT6RSsG4XztZxgy6FIeL1w5COdr723YoEtZXrxDEM7X3pPmu+1O1D2A+3ejNXwhYvR45wwfdDdLb6u8fVzsFbYUQ9/l6KbmPcJi7yNOQdCIQtCtbTl5OaWbI2hE0QuaU8uL2L70ggYOIOjWtjwdx1N3zRE0ohB0DzUnL6dzF5pBiz3QWLL6j1Cfn+ajXfp4zddUI7gnXvo+6D7AV++vqDiJrSIWR9AH3Mf78c37X+JcevPQ5d/CKxhBNzSN8j7utd+LdnSD/vzV+oHT3OkdFbHg/edSVB8UBoqKWRhBI4p20KJ/rQ1PeC/aQQMb6QctfBoMSXwf+kEDG3gELX4qDMNgDx5BA5V8gjY4HaKZzN8naKCCV9Amp0Qco7l7BQ084Be00WkRwWzefkGXYjdkW4Zz9gy6FMthWzGdr2/QwAzvoE1PEXnGc/UOuhTr4Usyn6d/0KXYL0FGwBwzgi4lYhmXCplfTtClxCzldEFzywq6lKjlnCJsXnlBlxK3pG4C55QZdCmRy2oqdD65QZcSu7TDgueSHXQp0cvbJXweut8KrCV+2GV8yDf5J/TUIEt9ZaDbPVbQpQy13FLKcLd3jLsc90a4CzJYyDdjBn2TGPagId+MHfRNQtiDh3xD0FOOYRPyLwh6jkPYhDyLoNdMo1GIm4gfIuha9zGdETgBb0bQe83FdiRy4m2CoFsiysuN90ohohE0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0ohA0otR/s8YPbzteBtAGJzSiEDSirN/l+PbjpMsA2uCERhSCRhSCRhSCRhSCRhSCRpR/AcUpTl6oQ/m/AAAAAElFTkSuQmCC" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JEN台" />
+  <title>JENの工作台 · 学习 / 工作 / 生活</title>
+  <style>
+:root {
+  --bg: #fff5f8;
+  --surface: #ffffff;
+  --surface-2: #fff0f5;
+  --surface-3: #ffe4ed;
+  --border: #ffd6e4;
+  --border-2: #ffc2d6;
+  --text: #5a3d4d;
+  --text-soft: #8a6a7a;
+  --text-faint: #bfa8b4;
+  --primary: #ff7aa2;
+  --primary-dark: #ff5a8a;
+  --primary-soft: #ffe4ed;
+  --primary-soft-2: #fff0f5;
+  --accent: #ffd93d;
+  --life: #70d6a3;
+  --work: #ffb366;
+  --learning: #ff8fb3;
+  --shadow: 0 10px 30px rgba(255, 122, 162, .12);
+  --shadow-lg: 0 16px 45px rgba(255, 122, 162, .22);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --radius-pill: 999px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font-family: inherit; font-size: 14px; }
+button { cursor: pointer; }
+
+/* ---------- 顶部栏（仅移动端） ---------- */
+.topbar {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+  padding: 0 16px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 40;
+}
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-logo { font-size: 24px; }
+.brand strong { font-size: 17px; color: var(--primary-dark); }
+.menu-toggle {
+  width: 38px; height: 38px; border: 0; border-radius: 12px;
+  background: var(--surface-2); color: var(--primary-dark); font-size: 18px;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ---------- 布局 ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  height: 100vh;
+}
+
+/* ---------- 左侧菜单 ---------- */
+.nav-rail {
+  background: linear-gradient(180deg, #fff8fa 0%, #fff0f5 100%);
+  border-right: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  padding: 24px 16px 18px;
+  gap: 10px;
+  position: relative;
+  z-index: 30;
+}
+.nav-brand {
+  text-align: center;
+  padding: 10px 6px 20px;
+  border-bottom: 2px dashed var(--border-2);
+  margin-bottom: 8px;
+}
+.nav-brand-emoji { font-size: 42px; margin-bottom: 6px; }
+.nav-brand-title { font-size: 18px; font-weight: 700; color: var(--primary-dark); }
+.nav-brand-sub { font-size: 11px; color: var(--text-faint); margin-top: 2px; }
+
+.nav-menu { display: flex; flex-direction: column; gap: 10px; }
+.nav-item {
+  width: 100%; border: 0; background: transparent;
+  color: var(--text-soft); border-radius: 16px;
+  padding: 13px 14px; text-align: left;
+  display: flex; align-items: center; gap: 12px;
+  transition: .2s; font-weight: 500;
+}
+.nav-item .nav-ico { font-size: 22px; width: 30px; text-align: center; }
+.nav-item .nav-label { font-size: 15px; }
+.nav-item:hover { background: var(--surface-2); color: var(--text); }
+.nav-item.active { background: linear-gradient(90deg, var(--primary) 0%, #ff9ab8 100%); color: #fff; box-shadow: 0 6px 18px rgba(255, 122, 162, .35); }
+.nav-spacer { flex: 1; }
+.nav-footer { display: flex; flex-direction: column; gap: 10px; }
+.nav-footer .nav-item { padding: 11px 14px; }
+.nav-date { text-align: center; font-size: 11px; color: var(--text-faint); padding: 6px; }
+
+/* ---------- 主内容区 ---------- */
+.content { overflow-y: auto; padding: 28px 30px 40px; position: relative; }
+.module-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 22px; gap: 16px; flex-wrap: wrap; }
+.module-title { margin: 0; font-size: 24px; color: var(--primary-dark); }
+.module-desc { margin: 6px 0 0; color: var(--text-soft); font-size: 13px; }
+.module-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.module-body { min-height: 200px; }
+
+/* ---------- 卡片 ---------- */
+.section { margin-bottom: 28px; }
+.section > h3 { font-size: 16px; margin: 0 0 14px; display: flex; align-items: center; gap: 8px; color: var(--primary-dark); }
+.section > h3 .count { font-size: 12px; color: var(--text-faint); font-weight: 400; background: var(--surface-2); padding: 2px 10px; border-radius: 999px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow); transition: .18s; position: relative;
+}
+.card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+.card .card-title { font-weight: 700; font-size: 15px; margin-bottom: 5px; word-break: break-word; color: var(--text); }
+.card .card-sub { color: var(--text-soft); font-size: 12px; margin-bottom: 10px; }
+.card .card-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.pill {
+  font-size: 11px; padding: 4px 10px; border-radius: 999px;
+  background: var(--surface-2); color: var(--text-soft); border: 1px solid var(--border);
+}
+.card-actions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
+
+.btn {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  padding: 9px 15px; border-radius: 12px; font-size: 13px; transition: .15s;
+  display: inline-flex; align-items: center; gap: 5px; font-weight: 500;
+}
+.btn:hover { background: var(--surface-2); }
+.btn.primary { background: linear-gradient(90deg, var(--primary) 0%, #ff9ab8 100%); color: #fff; border-color: transparent; box-shadow: 0 5px 15px rgba(255, 122, 162, .3); }
+.btn.primary:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.btn.warn { background: var(--work); color: #fff; border-color: transparent; }
+.btn.danger { color: #ff5a5a; border-color: #ffd0d0; }
+.btn.danger:hover { background: #fff2f2; }
+.btn.sm { padding: 6px 11px; font-size: 12px; border-radius: 10px; }
+.btn.block { width: 100%; justify-content: center; }
+
+/* Progress */
+.progress { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin: 8px 0; }
+.progress > span { display: block; height: 100%; background: linear-gradient(90deg, var(--primary), #ff9ab8); }
+.progress-label { font-size: 12px; color: var(--text-soft); }
+
+/* Reading cover */
+.book-cover { width: 58px; height: 84px; object-fit: cover; border-radius: 8px; background: var(--surface-2); box-shadow: var(--shadow); flex-shrink: 0; }
+.book-card { display: flex; gap: 14px; }
+.book-info { flex: 1; min-width: 0; }
+
+/* Timer */
+.timer-box {
+  display: flex; align-items: center; gap: 18px; background: linear-gradient(135deg, var(--primary-soft) 0%, #fff5f8 100%);
+  border-radius: var(--radius); padding: 22px 24px; margin-bottom: 18px; flex-wrap: wrap; border: 1px solid var(--border);
+}
+.timer-display { font-size: 42px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--primary-dark); letter-spacing: 1px; }
+.timer-controls { display: flex; gap: 8px; }
+.timer-select { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; background: #fff; min-width: 200px; color: var(--text); }
+.timer-active-task { font-size: 13px; color: var(--text-soft); }
+.timer-active-task b { color: var(--primary-dark); }
+
+/* Table (schedule) */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+table.grid-table { width: 100%; border-collapse: collapse; min-width: 560px; }
+.grid-table th, .grid-table td { border: 1px solid var(--border); padding: 10px 10px; text-align: center; font-size: 13px; }
+.grid-table th { background: var(--surface-2); font-weight: 700; color: var(--primary-dark); }
+.grid-table .cell-subject { font-weight: 700; color: var(--text); }
+.grid-table .cell-empty { color: var(--text-faint); }
+.period-col { width: 64px; background: var(--surface-2); font-weight: 700; color: var(--primary-dark); }
+
+/* Finance summary */
+.fin-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap: 14px; margin-bottom: 16px; }
+.fin-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
+.fin-card .fin-label { font-size: 12px; color: var(--text-soft); }
+.fin-card .fin-value { font-size: 22px; font-weight: 800; margin-top: 4px; }
+.fin-value.income { color: var(--life); }
+.fin-value.expense { color: #ff5a5a; }
+
+/* Mood */
+.mood-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px,1fr)); gap: 12px; }
+.mood-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow); }
+.mood-emoji { font-size: 32px; }
+.mood-date { font-size: 12px; color: var(--text-soft); margin-top: 8px; }
+
+/* Stats row */
+.stat-row { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow); min-width: 110px; }
+.stat .num { font-size: 24px; font-weight: 800; color: var(--primary-dark); }
+.stat .lbl { font-size: 12px; color: var(--text-soft); }
+
+/* Empty state */
+.empty-state { text-align: center; color: var(--text-faint); padding: 42px 14px; border: 2px dashed var(--border); border-radius: var(--radius); background: var(--surface-2); }
+
+/* ---------- 每日待办抽屉 ---------- */
+.todo-rail {
+  position: fixed; top: 0; right: 0; bottom: 0; width: 340px;
+  background: linear-gradient(180deg, #fff8fa 0%, #ffffff 100%);
+  border-left: 1px solid var(--border); z-index: 35;
+  display: flex; flex-direction: column; padding: 22px 18px 20px; gap: 14px;
+  box-shadow: -10px 0 40px rgba(255, 122, 162, .12);
+  transition: transform .28s ease;
+}
+.todo-rail.closed { transform: translateX(100%); }
+.todo-head { display: flex; flex-direction: column; gap: 12px; }
+.todo-title-row { display: flex; justify-content: space-between; align-items: center; }
+.todo-title-row h2 { margin: 0; font-size: 18px; color: var(--primary-dark); }
+.todo-close {
+  width: 32px; height: 32px; border: 0; border-radius: 50%;
+  background: var(--primary); color: #fff; font-size: 16px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(255, 122, 162, .35);
+}
+.todo-date { border: 1px solid var(--border); border-radius: 12px; padding: 8px 12px; background: var(--surface-2); color: var(--text); }
+.todo-progress { display: flex; align-items: center; gap: 10px; }
+.todo-progress-bar { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+.todo-progress-bar span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), #ff9ab8); transition: width .3s; }
+.todo-progress-text { font-size: 12px; color: var(--text-soft); white-space: nowrap; }
+
+.todo-add { display: flex; gap: 6px; }
+.todo-add input { flex: 1; min-width: 0; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; background: var(--surface-2); }
+.todo-add input::placeholder { color: var(--text-faint); }
+.todo-add select { border: 1px solid var(--border); border-radius: 12px; padding: 0 8px; background: var(--surface-2); color: var(--text); }
+.add-btn { border: 0; background: var(--primary); color: #fff; width: 40px; border-radius: 12px; font-size: 18px; box-shadow: 0 4px 12px rgba(255, 122, 162, .3); }
+
+.todo-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { border: 1px solid var(--border); background: var(--surface); color: var(--text-soft); padding: 5px 11px; border-radius: 999px; font-size: 12px; }
+.chip.active { background: var(--primary-soft); color: var(--primary-dark); border-color: transparent; font-weight: 600; }
+
+.todo-list { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 9px; padding-right: 2px; }
+.todo-item { display: flex; align-items: flex-start; gap: 10px; padding: 11px 12px; background: var(--surface-2); border-radius: 14px; border: 1px solid var(--border); }
+.todo-item .cb { margin-top: 2px; width: 17px; height: 17px; accent-color: var(--primary); flex-shrink: 0; }
+.todo-item .todo-main { flex: 1; min-width: 0; }
+.todo-item .todo-text { font-size: 13px; word-break: break-word; }
+.todo-item.done .todo-text { text-decoration: line-through; color: var(--text-faint); }
+.todo-item .todo-meta { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.tag { font-size: 10px; padding: 2px 8px; border-radius: 999px; }
+.tag.learning { background: var(--primary-soft); color: var(--primary-dark); }
+.tag.work { background: #fff3e6; color: #e67e22; }
+.tag.life { background: #e8f9f1; color: #27ae60; }
+.tag.general { background: #f3f0f4; color: var(--text-soft); }
+.todo-del { border: 0; background: transparent; color: var(--text-faint); font-size: 14px; opacity: 0; transition: .15s; }
+.todo-item:hover .todo-del { opacity: 1; }
+.todo-empty { color: var(--text-faint); font-size: 13px; text-align: center; padding: 34px 10px; }
+
+/* ---------- Modal ---------- */
+.modal {
+  border: 0; border-radius: var(--radius); padding: 0; width: min(520px, 92vw); max-height: 88vh;
+  box-shadow: var(--shadow-lg); background: var(--surface); overflow: visible; border: 1px solid var(--border);
+}
+.modal::backdrop { background: rgba(90, 61, 77, .45); backdrop-filter: blur(2px); }
+.modal-head { display: flex; justify-content: space-between; align-items: center; padding: 18px 22px; border-bottom: 1px solid var(--border); background: var(--surface-2); border-radius: var(--radius) var(--radius) 0 0; }
+.modal-head h3 { margin: 0; font-size: 17px; color: var(--primary-dark); }
+.modal-close { border: 0; background: transparent; font-size: 24px; color: var(--text-faint); line-height: 1; }
+.modal-body { padding: 20px 22px; overflow-y: auto; max-height: 64vh; }
+.modal-foot { padding: 14px 22px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 10px; }
+
+.field { margin-bottom: 14px; }
+.field > label { display: block; font-size: 13px; color: var(--text-soft); margin-bottom: 6px; font-weight: 500; }
+.field input, .field select, .field textarea {
+  width: 100%; border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px; background: var(--surface-2); color: var(--text);
+}
+.field textarea { resize: vertical; min-height: 70px; }
+.field-row { display: flex; gap: 12px; }
+.field-row > .field { flex: 1; }
+.field .hint { font-size: 11px; color: var(--text-faint); margin-top: 4px; }
+.cover-preview { width: 70px; height: 100px; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); margin-top: 8px; }
+.req { color: #ff5a5a; }
+
+/* Toast */
+.toast {
+  position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(10px);
+  background: var(--primary-dark); color: #fff; padding: 12px 20px; border-radius: 14px; font-size: 13px;
+  box-shadow: var(--shadow-lg); z-index: 99; opacity: 0; transition: .25s; pointer-events: none;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* Scrollbar */
+.content::-webkit-scrollbar, .todo-list::-webkit-scrollbar, .modal-body::-webkit-scrollbar { width: 8px; }
+.content::-webkit-scrollbar-thumb, .todo-list::-webkit-scrollbar-thumb, .modal-body::-webkit-scrollbar-thumb { background: #f0c4d4; border-radius: 8px; }
+
+/* Dashboard widgets */
+.dash-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.dash-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow); display: flex; align-items: center; gap: 14px;
+}
+.dash-card .dash-ico { width: 48px; height: 48px; border-radius: 16px; background: var(--primary-soft); font-size: 24px; display: flex; align-items: center; justify-content: center; }
+.dash-card .dash-info { flex: 1; }
+.dash-card .dash-val { font-size: 22px; font-weight: 800; color: var(--primary-dark); }
+.dash-card .dash-lbl { font-size: 12px; color: var(--text-soft); }
+.dash-section-title { font-size: 16px; color: var(--primary-dark); margin: 0 0 12px; font-weight: 700; }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+  .content { padding: 20px 18px 30px; }
+  .todo-rail { width: 100%; }
+  .todo-rail.closed { transform: translateX(100%); }
+}
+
+@media (max-width: 768px) {
+  .topbar { display: flex; }
+  .nav-rail {
+    position: fixed; left: 0; top: 0; bottom: 0; width: 80%;
+    transform: translateX(-100%); transition: transform .28s ease;
+    border-right: 0; box-shadow: 10px 0 40px rgba(90, 61, 77, .18);
+  }
+  .nav-rail.open { transform: translateX(0); }
+  .nav-overlay {
+    display: none; position: fixed; inset: 0; background: rgba(90, 61, 77, .35); z-index: 25;
+  }
+  .nav-overlay.show { display: block; }
+  .module-head { flex-direction: column; align-items: flex-start; }
+}
+
+@media (min-width: 1025px) {
+  .content { margin-right: 340px; }
+  .todo-rail.closed { transform: translateX(0); }
+  .todo-close { display: none; }
+}
+
+</style>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+    <div class="brand">
+      <span class="brand-logo">🌸</span>
+      <strong>JENの工作台</strong>
+    </div>
+    <button class="menu-toggle" id="todoToggle" aria-label="打开待办">📝</button>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="layout">
+    <aside class="nav-rail" id="navRail">
+      <div class="nav-brand">
+        <div class="nav-brand-emoji">🐰</div>
+        <div class="nav-brand-title">JENの工作台</div>
+        <div class="nav-brand-sub">学习 · 工作 · 生活</div>
+      </div>
+      <nav class="nav-menu">
+        <button class="nav-item active" data-module="dashboard">
+          <span class="nav-ico">🏠</span><span class="nav-label">首页仪表盘</span>
+        </button>
+        <button class="nav-item" data-module="learning">
+          <span class="nav-ico">📚</span><span class="nav-label">英语学习</span>
+        </button>
+        <button class="nav-item" data-module="work">
+          <span class="nav-ico">💼</span><span class="nav-label">工作事务</span>
+        </button>
+        <button class="nav-item" data-module="life">
+          <span class="nav-ico">🌿</span><span class="nav-label">生活记录</span>
+        </button>
+      </nav>
+      <div class="nav-spacer"></div>
+      <div class="nav-footer">
+        <button class="nav-item" id="dataManageBtn">
+          <span class="nav-ico">⚙️</span><span class="nav-label">数据管理</span>
+        </button>
+        <div class="nav-date" id="sideDate"></div>
+      </div>
+    </aside>
+    <main class="content" id="content">
+      <div class="module-head">
+        <div>
+          <h1 class="module-title" id="moduleTitle">首页仪表盘</h1>
+          <p class="module-desc" id="moduleDesc">今天也是元气满满的一天 ✨</p>
+        </div>
+        <div class="module-actions" id="moduleActions"></div>
+      </div>
+      <div class="module-body" id="moduleBody"></div>
+    </main>
+  </div>
+  <aside class="todo-rail" id="todoRail">
+    <div class="todo-head">
+      <div class="todo-title-row">
+        <h2>📝 每日待办</h2>
+        <button class="todo-close" id="todoClose" aria-label="关闭">✕</button>
+      </div>
+      <input type="date" id="todoDate" class="todo-date" />
+      <div class="todo-progress">
+        <div class="todo-progress-bar"><span id="todoProgressFill"></span></div>
+        <span class="todo-progress-text" id="todoProgressText">0 / 0</span>
+      </div>
+    </div>
+    <form class="todo-add" id="todoAddForm">
+      <input type="text" id="todoInput" placeholder="添加一条可爱待办…" maxlength="120" />
+      <select id="todoModule" title="关联模块">
+        <option value="learning">学习</option>
+        <option value="work">工作</option>
+        <option value="life">生活</option>
+        <option value="">通用</option>
+      </select>
+      <button type="submit" class="add-btn">＋</button>
+    </form>
+    <div class="todo-filters" id="todoFilters">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="learning">学习</button>
+      <button class="chip" data-filter="work">工作</button>
+      <button class="chip" data-filter="life">生活</button>
+      <button class="chip" data-filter="">通用</button>
+    </div>
+    <div class="todo-list" id="todoList"></div>
+  </aside>
+  <input type="file" id="importFile" accept="application/json" hidden />
+  <dialog id="modal" class="modal"></dialog>
+  <div id="toast" class="toast" hidden></div>
+  <script>
+/* ============================================================
+   核心应用：状态 / 存储 / 导航 / 每日待办侧栏 / 弹窗 / 导入导出
+   ============================================================ */
+window.WB = (function () {
+  const STORAGE_KEY = "workbench_v1";
+
+  /* ---------- 工具函数 ---------- */
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+  function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+
+  function todayStr(d = new Date()) {
+    const z = (n) => String(n).padStart(2, "0");
+    return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
+  }
+  function fmtDateCN(s) {
+    if (!s) return "";
+    const [y, m, d] = s.split("-");
+    return `${Number(m)}月${Number(d)}日`;
+  }
+  function escapeHtml(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function fmtDuration(sec) {
+    sec = Math.max(0, Math.round(sec));
+    const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    if (h > 0) return `${h}时${String(m).padStart(2, "0")}分`;
+    if (m > 0) return `${m}分${String(s).padStart(2, "0")}秒`;
+    return `${s}秒`;
+  }
+  function fmtMoney(n) { return Number(n).toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+  let toastTimer;
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg;
+    t.hidden = false;
+    requestAnimationFrame(() => t.classList.add("show"));
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      t.classList.remove("show");
+      setTimeout(() => (t.hidden = true), 250);
+    }, 2200);
+  }
+
+  /* ---------- 图片处理（压缩后再存 localStorage） ---------- */
+  function readImageDataURL(file) {
+    return new Promise((resolve) => {
+      if (!file) return resolve("");
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 360;
+          let { width: w, height: h } = img;
+          if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
+          const canvas = document.createElement("canvas");
+          canvas.width = w; canvas.height = h;
+          canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+          try { resolve(canvas.toDataURL("image/jpeg", 0.82)); }
+          catch (e) { resolve(reader.result); }
+        };
+        img.onerror = () => resolve(reader.result);
+        img.src = reader.result;
+      };
+      reader.onerror = () => resolve("");
+      reader.readAsDataURL(file);
+    });
+  }
+
+  /* ---------- 状态 / 存储 ---------- */
+  function defaultState() {
+    return {
+      version: 1,
+      todos: [],
+      learning: { items: [], sessions: [], readings: [] },
+      work: { schedule: [], prep: [], events: [], homework: [] },
+      life: { moods: [], status: [], diet: [], exercise: [], podcasts: [], finance: { transactions: [] } },
+    };
+  }
+
+  let state = load();
+
+  function load() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      const parsed = JSON.parse(raw);
+      return deepMerge(defaultState(), parsed);
+    } catch (e) {
+      console.warn("加载数据失败，使用默认数据", e);
+      return defaultState();
+    }
+  }
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) {
+      console.error("保存失败", e);
+      toast("保存失败：存储空间可能已满（图片过多）");
+    }
+  }
+  function deepMerge(base, over) {
+    if (Array.isArray(base)) return Array.isArray(over) ? over : base;
+    if (base && typeof base === "object") {
+      const out = { ...base };
+      for (const k in over) {
+        if (base[k] && typeof base[k] === "object" && !Array.isArray(base[k])) out[k] = deepMerge(base[k], over[k]);
+        else out[k] = over[k];
+      }
+      return out;
+    }
+    return over === undefined ? base : over;
+  }
+
+  /* ---------- 通用弹窗 ---------- */
+  function openModal({ title, body, footer, onMount }) {
+    const m = $("#modal");
+    m.innerHTML = `
+      <div class="modal-head"><h3>${escapeHtml(title)}</h3><button class="modal-close" data-close aria-label="关闭">×</button></div>
+      <div class="modal-body">${body}</div>
+      ${footer ? `<div class="modal-foot">${footer}</div>` : ""}`;
+    m.querySelector("[data-close]").onclick = () => m.close();
+    if (onMount) onMount(m);
+    if (!m.open) m.showModal();
+    return m;
+  }
+
+  function fieldHTML(f, value) {
+    const v = value == null ? "" : value;
+    const req = f.required ? '<span class="req">*</span>' : "";
+    const hint = f.hint ? `<div class="hint">${escapeHtml(f.hint)}</div>` : "";
+    let control = "";
+    if (f.type === "textarea") {
+      control = `<textarea name="${f.name}" placeholder="${escapeHtml(f.placeholder || "")}" rows="${f.rows || 3}">${escapeHtml(v)}</textarea>`;
+    } else if (f.type === "select") {
+      const opts = (f.options || []).map((o) => {
+        const ov = typeof o === "object" ? o.value : o;
+        const ol = typeof o === "object" ? o.label : o;
+        return `<option value="${escapeHtml(ov)}" ${String(ov) === String(v) ? "selected" : ""}>${escapeHtml(ol)}</option>`;
+      }).join("");
+      control = `<select name="${f.name}">${opts}</select>`;
+    } else if (f.type === "file") {
+      control = `<input type="file" name="${f.name}" accept="image/*" />
+        ${v ? `<img class="cover-preview" src="${v}" alt="封面预览">` : ""}`;
+    } else if (f.type === "checkbox") {
+      control = `<label style="display:flex;align-items:center;gap:8px;"><input type="checkbox" name="${f.name}" ${v ? "checked" : ""}/> ${escapeHtml(f.checkLabel || "")}</label>`;
+    } else {
+      const step = f.step ? `step="${f.step}"` : "";
+      control = `<input type="${f.type || "text"}" name="${f.name}" value="${escapeHtml(v)}" placeholder="${escapeHtml(f.placeholder || "")}" ${step} />`;
+    }
+    return `<div class="field"><label>${escapeHtml(f.label)} ${req}</label>${control}${hint}</div>`;
+  }
+
+  /**
+   * 标准表单弹窗
+   * fields: [{name,label,type,options,required,hint,placeholder,rows,step,value,checkLabel}]
+   * onSubmit(data) -> 返回 false 则不关闭
+   */
+  function formModal({ title, fields, values = {}, submitText = "保存", onSubmit, onMount }) {
+    const body = fields.map((f) => fieldHTML(f, values[f.name])).join("");
+    const footer = `<button class="btn" data-close>取消</button><button class="btn primary" type="submit" form="wbForm">${escapeHtml(submitText)}</button>`;
+    const m = openModal({
+      title, body, footer,
+      onMount(dlg) {
+        const form = document.createElement("form");
+        form.id = "wbForm";
+        form.innerHTML = dlg.querySelector(".modal-body").innerHTML;
+        dlg.querySelector(".modal-body").innerHTML = "";
+        dlg.querySelector(".modal-body").appendChild(form);
+        form.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const data = {};
+          for (const f of fields) {
+            const input = form.querySelector(`[name="${f.name}"]`);
+            if (!input) { data[f.name] = values[f.name] ?? null; continue; }
+            if (f.type === "checkbox") data[f.name] = input.checked;
+            else if (f.type === "file") data[f.name] = input.files && input.files[0] ? await readImageDataURL(input.files[0]) : (values[f.name] || "");
+            else if (f.type === "number") data[f.name] = input.value === "" ? null : Number(input.value);
+            else data[f.name] = input.value;
+          }
+          for (const f of fields) {
+            if (f.required && (data[f.name] === "" || data[f.name] == null)) {
+              toast("请填写：" + f.label); return;
+            }
+          }
+          const res = onSubmit(data);
+          if (res !== false) m.close();
+        });
+        if (onMount) onMount(form, dlg);
+      },
+    });
+    return m;
+  }
+
+  /* confirm 弹窗 */
+  function confirmModal({ title, message, danger, confirmText = "确定", onConfirm }) {
+    const footer = `<button class="btn" data-close>取消</button><button class="btn ${danger ? "danger" : "primary"}" id="wbConfirmBtn">${escapeHtml(confirmText)}</button>`;
+    const m = openModal({ title, body: `<p style="margin:0;color:var(--text-soft)">${escapeHtml(message)}</p>`, footer });
+    m.querySelector("#wbConfirmBtn").onclick = () => { onConfirm && onConfirm(); m.close(); };
+  }
+
+  /* ---------- 模块注册 ---------- */
+  const modules = {};
+  function registerModule(name, def) { modules[name] = def; }
+
+  let current = "dashboard";
+  function switchModule(name) {
+    if (!modules[name]) return;
+    current = name;
+    $$(".nav-item[data-module]").forEach((n) => n.classList.toggle("active", n.dataset.module === name));
+    const def = modules[name];
+    $("#moduleTitle").textContent = def.title;
+    $("#moduleDesc").textContent = def.desc || "";
+    const actions = $("#moduleActions");
+    actions.innerHTML = "";
+    const body = $("#moduleBody");
+    body.innerHTML = "";
+    def.render(body, actions);
+    localStorage.setItem("wb_last_module", name);
+    closeMobileNav();
+    if (window.innerWidth <= 1024) closeTodoDrawer();
+  }
+
+  /* ---------- 每日待办侧栏 ---------- */
+  const MODULE_TAG = { learning: "学习", work: "工作", life: "生活", "": "通用" };
+  let todoDate = todayStr();
+  let todoFilter = "all";
+
+  function addTodo(text, module = "", sourceId = null) {
+    text = (text || "").trim();
+    if (!text) return false;
+    state.todos.push({ id: uid(), date: todoDate, text, module, sourceId: sourceId || null, done: false, doneAt: null });
+    save();
+    renderTodos();
+    toast("已加入每日待办");
+    return true;
+  }
+
+  function renderTodos() {
+    const list = $("#todoList");
+    const items = state.todos.filter((t) => t.date === todoDate);
+    const shown = todoFilter === "all" ? items : items.filter((t) => t.module === todoFilter);
+    const done = items.filter((t) => t.done).length;
+    const total = items.length;
+    $("#todoProgressFill").style.width = total ? (done / total) * 100 + "%" : "0%";
+    $("#todoProgressText").textContent = `${done} / ${total}`;
+
+    if (!shown.length) {
+      list.innerHTML = `<div class="todo-empty">${items.length ? "该分类下暂无待办" : "这一天还没有待办，添加一条吧 👆"}</div>`;
+      return;
+    }
+    list.innerHTML = shown.map((t) => `
+      <div class="todo-item ${t.done ? "done" : ""}">
+        <input type="checkbox" class="cb" ${t.done ? "checked" : ""} data-id="${t.id}" />
+        <div class="todo-main">
+          <div class="todo-text">${escapeHtml(t.text)}</div>
+          <div class="todo-meta">
+            <span class="tag ${t.module || "general"}">${MODULE_TAG[t.module] || "通用"}</span>
+            ${t.done && t.doneAt ? `<span style="font-size:11px;color:var(--text-faint)">✓ ${fmtDateCN(t.doneAt.split(" ")[0])}</span>` : ""}
+          </div>
+        </div>
+        <button class="todo-del" data-del="${t.id}" title="删除">🗑</button>
+      </div>`).join("");
+  }
+
+  function initTodos() {
+    $("#todoDate").value = todoDate;
+    $("#todoDate").max = todayStr();
+    $("#todoDate").addEventListener("change", (e) => { todoDate = e.target.value || todayStr(); renderTodos(); });
+
+    $("#todoAddForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = $("#todoInput");
+      if (addTodo(input.value, $("#todoModule").value)) input.value = "";
+    });
+
+    $("#todoFilters").addEventListener("click", (e) => {
+      const b = e.target.closest(".chip");
+      if (!b) return;
+      todoFilter = b.dataset.filter;
+      $$("#todoFilters .chip").forEach((c) => c.classList.toggle("active", c === b));
+      renderTodos();
+    });
+
+    $("#todoList").addEventListener("click", (e) => {
+      const del = e.target.closest("[data-del]");
+      if (del) {
+        state.todos = state.todos.filter((t) => t.id !== del.dataset.del);
+        save(); renderTodos(); return;
+      }
+      const cb = e.target.closest(".cb");
+      if (cb) {
+        const t = state.todos.find((x) => x.id === cb.dataset.id);
+        if (t) { t.done = cb.checked; t.doneAt = cb.checked ? new Date().toISOString() : null; save(); renderTodos(); }
+      }
+    });
+
+    // 初始状态：桌面展开，移动端收起
+    if (window.innerWidth <= 1024) $("#todoRail").classList.add("closed");
+    else $("#todoRail").classList.remove("closed");
+    renderTodos();
+  }
+
+  /* ---------- 导入 / 导出 / 数据管理 ---------- */
+  function exportData() {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `工作台数据_${todayStr()}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    toast("数据已导出");
+  }
+  function importData(file) {
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const data = JSON.parse(reader.result);
+        Object.assign(state, deepMerge(defaultState(), data));
+        save();
+        switchModule(current);
+        renderTodos();
+        toast("数据导入成功");
+      } catch (e) { toast("导入失败：文件格式不正确"); }
+    };
+    reader.readAsText(file);
+  }
+
+  function dataManager() {
+    const body = `
+      <div class="field"><label>存储空间占用</label>
+        <div class="pill">约 ${(JSON.stringify(state).length / 1024).toFixed(1)} KB</div>
+      </div>
+      <div class="field"><label>快速操作</label>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn" id="dmExport">⤓ 导出备份</button>
+          <button class="btn" id="dmImport">⤒ 导入备份</button>
+          <button class="btn danger" id="dmClear">🗑 清空全部数据</button>
+        </div>
+      </div>`;
+    openModal({
+      title: "数据管理", body,
+      onMount(dlg) {
+        dlg.querySelector("#dmExport").onclick = exportData;
+        dlg.querySelector("#dmImport").onclick = () => $("#importFile").click();
+        dlg.querySelector("#dmClear").onclick = () =>
+          confirmModal({
+            title: "清空全部数据", message: "将删除学习、工作、生活及待办的所有记录，且无法恢复。确定吗？", danger: true, confirmText: "确认清空",
+            onConfirm: () => { Object.assign(state, defaultState()); save(); switchModule(current); renderTodos(); dlg.close(); toast("已清空全部数据"); },
+          });
+      },
+    });
+  }
+
+  /* ---------- 初始化 ---------- */
+  function init() {
+    const sideDate = $("#sideDate");
+    if (sideDate) sideDate.textContent = `${todayStr()} 周${"日一二三四五六"[new Date().getDay()]} ✨`;
+
+    $("#navRail").addEventListener("click", (e) => {
+      const b = e.target.closest(".nav-item[data-module]");
+      if (b) switchModule(b.dataset.module);
+    });
+    $("#dataManageBtn").addEventListener("click", () => { closeMobileNav(); dataManager(); });
+
+    const menuToggle = $("#menuToggle");
+    if (menuToggle) menuToggle.addEventListener("click", openMobileNav);
+    const todoToggle = $("#todoToggle");
+    if (todoToggle) todoToggle.addEventListener("click", openTodoDrawer);
+    const todoClose = $("#todoClose");
+    if (todoClose) todoClose.addEventListener("click", closeTodoDrawer);
+    const overlay = $("#navOverlay");
+    if (overlay) overlay.addEventListener("click", closeMobileNav);
+    const importFile = $("#importFile");
+    if (importFile) importFile.addEventListener("change", (e) => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ""; });
+
+    initTodos();
+    const last = localStorage.getItem("wb_last_module");
+    switchModule(modules[last] ? last : "dashboard");
+  }
+
+  function openMobileNav() { $("#navRail").classList.add("open"); $("#navOverlay").classList.add("show"); }
+  function closeMobileNav() { $("#navRail").classList.remove("open"); $("#navOverlay").classList.remove("show"); }
+  function openTodoDrawer() { $("#todoRail").classList.remove("closed"); }
+  function closeTodoDrawer() { $("#todoRail").classList.add("closed"); }
+
+  document.addEventListener("DOMContentLoaded", init);
+
+  return {
+    get state() { return state; },
+    save, uid, todayStr, fmtDateCN, escapeHtml, fmtDuration, fmtMoney,
+    toast, openModal, formModal, confirmModal, readImageDataURL,
+    registerModule, switchModule, addTodo, renderTodos,
+    get current() { return current; },
+    $ , $$,
+  };
+})();
+
+</script>
+  <script>
+/* ============================================================
+   首页仪表盘：聚合学习 / 工作 / 生活数据总览
+   ============================================================ */
+(function () {
+  const WB = window.WB;
+  const { state, $, $$, escapeHtml, fmtDuration, fmtMoney, fmtDateCN, todayStr, switchModule } = WB;
+
+  function greet() {
+    const h = new Date().getHours();
+    if (h < 6) return "夜深了，早点休息 🌙";
+    if (h < 11) return "早上好，今天也要加油 ☀️";
+    if (h < 14) return "中午好，记得好好吃饭 🍱";
+    if (h < 18) return "下午好，保持专注 💪";
+    return "晚上好，复盘一下今天吧 🌟";
+  }
+
+  function statCard(ico, val, lbl, action) {
+    return `<div class="dash-card" ${action ? `style="cursor:pointer" onclick="${action}"` : ""}>
+      <div class="dash-ico">${ico}</div>
+      <div class="dash-info">
+        <div class="dash-val">${val}</div>
+        <div class="dash-lbl">${lbl}</div>
+      </div>
+    </div>`;
+  }
+
+  function render(body, actions) {
+    actions.innerHTML = `<button class="btn primary" onclick="WB.switchModule('learning')">开始学习</button>
+      <button class="btn" onclick="WB.switchModule('work')">处理工作</button>`;
+
+    const today = todayStr();
+    const todos = state.todos.filter((t) => t.date === today);
+    const done = todos.filter((t) => t.done).length;
+    const todoPct = todos.length ? Math.round((done / todos.length) * 100) : 0;
+    const focusSec = state.learning.sessions.filter((s) => s.date === today).reduce((a, s) => a + (s.sec || 0), 0);
+    const txToday = state.life.finance.transactions.filter((t) => t.date === today);
+    const income = txToday.filter((t) => t.type === "in").reduce((a, t) => a + t.amount, 0);
+    const expense = txToday.filter((t) => t.type === "out").reduce((a, t) => a + t.amount, 0);
+    const exercise = state.life.exercise.filter((e) => e.date === today);
+    const exerciseMin = exercise.reduce((a, e) => a + (e.duration || 0), 0);
+    const todaySchedule = state.work.schedule.filter((c) => c.day === new Date().getDay() || (c.day === 7 && new Date().getDay() === 0));
+
+    body.innerHTML = `
+      <div class="section">
+        <div class="dash-card" style="background: linear-gradient(135deg, var(--primary-soft) 0%, #fff5f8 100%); border-color: var(--border-2);">
+          <div class="dash-ico" style="background:#fff; font-size:28px">🐰</div>
+          <div class="dash-info">
+            <div class="dash-val" style="font-size:18px; color:var(--primary-dark)">${greet()}</div>
+            <div class="dash-lbl">${todayStr()} · ${["周日","周一","周二","周三","周四","周五","周六"][new Date().getDay()]}</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="dash-section-title">📊 今日概览</h3>
+      <div class="dash-grid">
+        ${statCard("📝", `${todoPct}%`, `${done}/${todos.length} 待办完成`, "WB.switchModule('dashboard'); document.getElementById('todoRail').classList.remove('closed')")}
+        ${statCard("⏱️", fmtDuration(focusSec), "今日专注", "WB.switchModule('learning')")}
+        ${statCard("💰", `¥${fmtMoney(income - expense)}`, "今日收支", "WB.switchModule('life')")}
+        ${statCard("🏃", exerciseMin ? `${exerciseMin}分` : "—", "今日运动", "WB.switchModule('life')")}
+      </div>
+
+      <div class="section">
+        <h3 class="dash-section-title">📚 最近阅读</h3>
+        ${state.learning.readings.length ? `<div class="grid">${state.learning.readings.slice().reverse().slice(0, 3).map(bookMini).join("")}</div>` : `<div class="empty-state">还没有阅读记录，去「学习」模块添加一本书吧 📖</div>`}
+      </div>
+
+      <div class="section">
+        <h3 class="dash-section-title">🗓 今日课程（${todaySchedule.length} 节）</h3>
+        ${todaySchedule.length ? `<div class="grid">${todaySchedule.map(courseMini).join("")}</div>` : `<div class="empty-state">今天没有课程，好好休息 🎈</div>`}
+      </div>
+
+      <div class="section">
+        <h3 class="dash-section-title">😊 最近心情</h3>
+        ${state.life.moods.length ? `<div class="mood-grid">${state.life.moods.slice().reverse().slice(0, 3).map(moodMini).join("")}</div>` : `<div class="empty-state">还没有心情记录，去「生活」模块记录一下 🌸</div>`}
+      </div>
+    `;
+  }
+
+  function bookMini(b) {
+    return `<div class="card">
+      <div class="book-card">
+        ${b.cover ? `<img class="book-cover" src="${b.cover}" alt="封面">` : `<div class="book-cover" style="display:flex;align-items:center;justify-content:center;font-size:24px">📕</div>`}
+        <div class="book-info">
+          <div class="card-title">${escapeHtml(b.title)}</div>
+          <div class="card-sub">${b.author ? escapeHtml(b.author) : "未知作者"}</div>
+          <div class="progress"><span style="width:${b.progress || 0}%"></span></div>
+          <div class="progress-label">进度 ${b.progress || 0}% · ${b.durationMin || 0} 分钟</div>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function courseMini(c) {
+    return `<div class="card">
+      <div class="card-title">${escapeHtml(c.subject)}</div>
+      <div class="card-sub">第 ${c.period} 节</div>
+      <div class="card-meta">
+        ${c.cls ? `<span class="pill">${escapeHtml(c.cls)}</span>` : ""}
+        ${c.location ? `<span class="pill">${escapeHtml(c.location)}</span>` : ""}
+      </div>
+    </div>`;
+  }
+
+  function moodMini(m) {
+    return `<div class="mood-card">
+      <div class="mood-emoji">${m.emoji}</div>
+      <div class="card-sub">${m.label}</div>
+      <div class="mood-date">${fmtDateCN(m.date)}</div>
+      ${m.note ? `<div class="card-sub" style="white-space:pre-wrap; margin-top:4px">${escapeHtml(m.note)}</div>` : ""}
+    </div>`;
+  }
+
+  WB.registerModule("dashboard", {
+    title: "首页仪表盘",
+    desc: "今日概览 · 一键触达学习 / 工作 / 生活",
+    render,
+  });
+})();
+
+</script>
+  <script>
+/* ============================================================
+   学习模块：自定义学习内容（含计时器） + 阅读记录
+   ============================================================ */
+(function () {
+  const WB = window.WB;
+  const { state, save, $, $$, uid, escapeHtml, fmtDuration, fmtDateCN, todayStr, addTodo, formModal, confirmModal, toast } = WB;
+
+  /* ---------- 计时器（跨模块保持运行） ---------- */
+  const timer = { itemId: null, running: false, startTs: 0, elapsed: 0, intervalId: null };
+
+  function itemSec(id) {
+    return state.learning.sessions.filter((s) => s.itemId === id).reduce((a, s) => a + (s.sec || 0), 0);
+  }
+  function sessionText(id) {
+    return state.learning.sessions.filter((s) => s.itemId === id).length;
+  }
+  function tick() {
+    const disp = $("#timerDisplay");
+    if (disp && timer.running) {
+      const cur = timer.elapsed + (Date.now() - timer.startTs) / 1000;
+      disp.textContent = fmtDuration(cur);
+    }
+  }
+  function startTimer(itemId) {
+    if (!itemId) { toast("请先选择要学习的内容"); return; }
+    if (timer.running && timer.itemId === itemId) return;
+    if (timer.running) finishTimer(true); // 先收尾上一个
+    timer.itemId = itemId;
+    timer.running = true;
+    timer.startTs = Date.now();
+    timer.elapsed = 0;
+    if (!timer.intervalId) timer.intervalId = setInterval(tick, 1000);
+    renderTimer();
+    const it = state.learning.items.find((x) => x.id === itemId);
+    toast("开始计时：" + (it ? it.title : "学习"));
+  }
+  function pauseTimer() {
+    if (!timer.running) return;
+    timer.elapsed += (Date.now() - timer.startTs) / 1000;
+    timer.running = false;
+    renderTimer();
+  }
+  function finishTimer(silent) {
+    if (timer.itemId) {
+      const sec = Math.round(timer.elapsed + (timer.running ? (Date.now() - timer.startTs) / 1000 : 0));
+      if (sec >= 1 && state.learning.items.find((x) => x.id === timer.itemId)) {
+        state.learning.sessions.push({ id: uid(), itemId: timer.itemId, sec, date: todayStr() });
+        save();
+        if (!silent) toast("已记录 " + fmtDuration(sec));
+      }
+    }
+    timer.running = false;
+    timer.itemId = null;
+    timer.elapsed = 0;
+    if (timer.intervalId) { clearInterval(timer.intervalId); timer.intervalId = null; }
+    renderTimer();
+    // 重新渲染学习内容列表以更新累计时长
+    const body = $("#moduleBody");
+    if (body && WB.current === "learning") render(body, $("#moduleActions"));
+  }
+
+  function renderTimer() {
+    const box = $("#timerBox");
+    if (!box) return;
+    const it = timer.itemId ? state.learning.items.find((x) => x.id === timer.itemId) : null;
+    const sel = `<select class="timer-select" id="timerSelect">
+      <option value="">— 选择学习内容 —</option>
+      ${state.learning.items.map((x) => `<option value="${x.id}" ${timer.itemId === x.id ? "selected" : ""}>${escapeHtml(x.title)}</option>`).join("")}
+    </select>`;
+    box.innerHTML = `
+      <div>
+        <div class="timer-display" id="timerDisplay">${fmtDuration(timer.running ? timer.elapsed + (Date.now() - timer.startTs) / 1000 : timer.elapsed)}</div>
+        <div class="timer-active-task">${it ? `正在学习：<b>${escapeHtml(it.title)}</b>` : "未开始计时"}</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        ${sel}
+        <div class="timer-controls">
+          ${timer.running
+            ? `<button class="btn warn" id="timerPause">⏸ 暂停</button>`
+            : `<button class="btn primary" id="timerStart">▶ 开始</button>`}
+          <button class="btn" id="timerFinish" ${timer.itemId ? "" : "disabled"}>✓ 完成并记录</button>
+        </div>
+      </div>`;
+    const selectEl = box.querySelector("#timerSelect");
+    if (selectEl) selectEl.onchange = (e) => {
+      if (timer.running) finishTimer(true);
+      timer.itemId = e.target.value || null;
+      timer.elapsed = 0;
+      renderTimer();
+    };
+    const startBtn = box.querySelector("#timerStart");
+    if (startBtn) startBtn.onclick = () => startTimer(selectEl ? selectEl.value : timer.itemId);
+    const pauseBtn = box.querySelector("#timerPause");
+    if (pauseBtn) pauseBtn.onclick = pauseTimer;
+    const finishBtn = box.querySelector("#timerFinish");
+    if (finishBtn) finishBtn.onclick = () => finishTimer(false);
+  }
+
+  /* ---------- 学习内容 CRUD ---------- */
+  function addItem() {
+    formModal({
+      title: "添加学习内容",
+      submitText: "添加",
+      values: {},
+      fields: [
+        { name: "title", label: "学习内容", type: "text", required: true, placeholder: "如：高等数学 第3章 / Python 爬虫实战" },
+        { name: "category", label: "分类 / 科目", type: "text", placeholder: "如：数学 / 编程 / 英语" },
+        { name: "note", label: "备注", type: "textarea", rows: 3, placeholder: "学习目标、资料链接等" },
+      ],
+      onSubmit: (d) => {
+        state.learning.items.push({ id: uid(), title: d.title, category: d.category, note: d.note, createdAt: Date.now(), totalSec: 0 });
+        save();
+        rerender();
+        toast("学习内容已添加");
+      },
+    });
+  }
+  function editItem(it) {
+    formModal({
+      title: "编辑学习内容",
+      submitText: "保存",
+      values: it,
+      fields: [
+        { name: "title", label: "学习内容", type: "text", required: true },
+        { name: "category", label: "分类 / 科目", type: "text" },
+        { name: "note", label: "备注", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { Object.assign(it, d); save(); rerender(); toast("已保存"); },
+    });
+  }
+
+  /* ---------- 阅读记录 CRUD ---------- */
+  function addReading() {
+    formModal({
+      title: "添加阅读记录",
+      submitText: "添加",
+      values: { status: "reading", start: todayStr() },
+      fields: [
+        { name: "title", label: "书名", type: "text", required: true },
+        { name: "author", label: "作者", type: "text" },
+        { name: "cover", label: "封面图片", type: "file", hint: "可选，自动压缩后保存" },
+        { name: "durationMin", label: "累计阅读时长（分钟）", type: "number", step: "1", placeholder: "如 320" },
+        { name: "progress", label: "阅读进度（%）", type: "number", step: "1", placeholder: "0-100" },
+        { name: "start", label: "开始日期", type: "date" },
+        { name: "end", label: "结束日期", type: "date", hint: "读完后再填" },
+        { name: "status", label: "状态", type: "select", options: [["reading", "在读"], ["finished", "已读完"], ["paused", "搁置"]] },
+        { name: "note", label: "读书笔记 / 感想", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => {
+        state.learning.readings.push({
+          id: uid(), title: d.title, author: d.author, cover: d.cover,
+          durationMin: d.durationMin || 0, progress: Math.max(0, Math.min(100, d.progress || 0)),
+          start: d.start, end: d.end, status: d.status, note: d.note,
+        });
+        save();
+        rerender();
+        toast("阅读记录已添加");
+      },
+    });
+  }
+  function editReading(b) {
+    formModal({
+      title: "编辑阅读记录",
+      submitText: "保存",
+      values: b,
+      fields: [
+        { name: "title", label: "书名", type: "text", required: true },
+        { name: "author", label: "作者", type: "text" },
+        { name: "cover", label: "封面图片", type: "file" },
+        { name: "durationMin", label: "累计阅读时长（分钟）", type: "number", step: "1" },
+        { name: "progress", label: "阅读进度（%）", type: "number", step: "1" },
+        { name: "start", label: "开始日期", type: "date" },
+        { name: "end", label: "结束日期", type: "date" },
+        { name: "status", label: "状态", type: "select", options: [["reading", "在读"], ["finished", "已读完"], ["paused", "搁置"]] },
+        { name: "note", label: "读书笔记 / 感想", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { Object.assign(b, d); save(); rerender(); toast("已保存"); },
+    });
+  }
+
+  /* ---------- 渲染 ---------- */
+  function rerender() {
+    const body = $("#moduleBody");
+    if (body && WB.current === "learning") render(body, $("#moduleActions"));
+  }
+
+  function render(body, actions) {
+    // 顶部操作按钮
+    actions.innerHTML = `<button class="btn primary" id="addItemBtn">＋ 学习内容</button>
+      <button class="btn" id="addReadBtn">📖 阅读记录</button>`;
+    $("#addItemBtn").onclick = addItem;
+    $("#addReadBtn").onclick = addReading;
+
+    const items = state.learning.items;
+    const totalFocus = state.learning.sessions.filter((s) => s.date === todayStr()).reduce((a, s) => a + s.sec, 0);
+
+    body.innerHTML = `
+      <div class="timer-box" id="timerBox"></div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">${items.length}</div><div class="lbl">学习内容</div></div>
+        <div class="stat"><div class="num">${state.learning.sessions.length}</div><div class="lbl">计时次数</div></div>
+        <div class="stat"><div class="num">${fmtDuration(totalFocus)}</div><div class="lbl">今日专注</div></div>
+        <div class="stat"><div class="num">${state.learning.readings.length}</div><div class="lbl">阅读书目</div></div>
+      </div>
+
+      <div class="section">
+        <h3>📚 自定义学习内容 <span class="count">${items.length}</span></h3>
+        ${items.length ? `<div class="grid">${items.map(itemCard).join("")}</div>` : `<div class="empty-state">还没有学习内容，点击右上角“＋ 学习内容”开始规划吧。</div>`}
+      </div>
+
+      <div class="section">
+        <h3>📖 阅读记录 <span class="count">${state.learning.readings.length}</span></h3>
+        ${readingStats()}
+        ${state.learning.readings.length ? `<div class="grid">${state.learning.readings.map(bookCard).join("")}</div>` : `<div class="empty-state">还没有阅读记录，记录一本正在读的书吧 📚</div>`}
+      </div>`;
+
+    renderTimer();
+    bindItemEvents();
+    bindBookEvents();
+  }
+
+  function itemCard(it) {
+    const sec = itemSec(it.id);
+    return `<div class="card" data-id="${it.id}">
+      <div class="card-title">${escapeHtml(it.title)}</div>
+      <div class="card-sub">${it.category ? escapeHtml(it.category) : "未分类"}</div>
+      <div class="card-meta">
+        <span class="pill">累计 ${fmtDuration(sec)}</span>
+        <span class="pill">${sessionText(it.id)} 次计时</span>
+      </div>
+      ${it.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(it.note)}</div>` : ""}
+      <div class="card-actions">
+        <button class="btn sm primary" data-act="start">▶ 计时</button>
+        <button class="btn sm" data-act="todo">＋待办</button>
+        <button class="btn sm" data-act="edit">编辑</button>
+        <button class="btn sm danger" data-act="del">删除</button>
+      </div>
+    </div>`;
+  }
+  function bindItemEvents() {
+    $$(".card[data-id]").forEach((card) => {
+      const id = card.dataset.id;
+      const it = state.learning.items.find((x) => x.id === id);
+      card.querySelector('[data-act="start"]').onclick = () => startTimer(id);
+      card.querySelector('[data-act="todo"]').onclick = () => addTodo("学习：" + it.title, "learning", id);
+      card.querySelector('[data-act="edit"]').onclick = () => editItem(it);
+      card.querySelector('[data-act="del"]').onclick = () =>
+        confirmModal({ title: "删除学习内容", message: "确定删除“" + it.title + "”吗？相关计时记录也会保留统计。", danger: true, confirmText: "删除",
+          onConfirm: () => { state.learning.items = state.learning.items.filter((x) => x.id !== id); save(); rerender(); } });
+    });
+  }
+
+  function readingStats() {
+    const r = state.learning.readings;
+    const reading = r.filter((x) => x.status === "reading").length;
+    const finished = r.filter((x) => x.status === "finished").length;
+    const mins = r.reduce((a, x) => a + (x.durationMin || 0), 0);
+    return `<div class="stat-row" style="margin-top:4px">
+      <div class="stat"><div class="num">${reading}</div><div class="lbl">在读</div></div>
+      <div class="stat"><div class="num">${finished}</div><div class="lbl">已读完</div></div>
+      <div class="stat"><div class="num">${Math.floor(mins / 60)}<span style="font-size:13px">时${mins % 60}分</span></div><div class="lbl">累计时长</div></div>
+    </div>`;
+  }
+  function bookCard(b) {
+    const statusMap = { reading: ["在读", "learning"], finished: ["已读完", "life"], paused: ["搁置", "general"] };
+    const [sl, sc] = statusMap[b.status] || ["在读", "learning"];
+    return `<div class="card" data-bid="${b.id}">
+      <div class="book-card">
+        ${b.cover ? `<img class="book-cover" src="${b.cover}" alt="封面">` : `<div class="book-cover" style="display:flex;align-items:center;justify-content:center;font-size:24px">📕</div>`}
+        <div class="book-info">
+          <div class="card-title">${escapeHtml(b.title)}</div>
+          <div class="card-sub">${b.author ? "作者：" + escapeHtml(b.author) : "未知作者"}</div>
+          <div class="card-meta">
+            <span class="tag ${sc}">${sl}</span>
+            <span class="pill">${b.durationMin || 0} 分钟</span>
+          </div>
+          <div class="progress"><span style="width:${b.progress || 0}%"></span></div>
+          <div class="progress-label">进度 ${b.progress || 0}%　${b.start ? fmtDateCN(b.start) : ""}${b.end ? " → " + fmtDateCN(b.end) : ""}</div>
+          ${b.note ? `<div class="card-sub" style="white-space:pre-wrap;margin-top:6px">${escapeHtml(b.note)}</div>` : ""}
+        </div>
+      </div>
+      <div class="card-actions">
+        <button class="btn sm" data-act="todo">＋待办</button>
+        <button class="btn sm" data-act="edit">编辑</button>
+        <button class="btn sm danger" data-act="del">删除</button>
+      </div>
+    </div>`;
+  }
+  function bindBookEvents() {
+    $$(".card[data-bid]").forEach((card) => {
+      const id = card.dataset.bid;
+      const b = state.learning.readings.find((x) => x.id === id);
+      card.querySelector('[data-act="todo"]').onclick = () => addTodo("阅读：" + b.title, "learning", id);
+      card.querySelector('[data-act="edit"]').onclick = () => editReading(b);
+      card.querySelector('[data-act="del"]').onclick = () =>
+        confirmModal({ title: "删除阅读记录", message: "确定删除“" + b.title + "”吗？", danger: true, confirmText: "删除",
+          onConfirm: () => { state.learning.readings = state.learning.readings.filter((x) => x.id !== id); save(); rerender(); } });
+    });
+  }
+
+  WB.registerModule("learning", {
+    title: "学习",
+    desc: "自定义学习内容（含计时器）与阅读记录",
+    render,
+  });
+})();
+
+</script>
+  <script>
+/* ============================================================
+   工作模块：课程表导入 · 备课 · 教研赛事 · 作业检查
+   ============================================================ */
+(function () {
+  const WB = window.WB;
+  const { state, save, $, $$, uid, escapeHtml, fmtDateCN, todayStr, addTodo, formModal, confirmModal, toast } = WB;
+
+  const DAYS = ["周一", "周二", "周三", "周四", "周五", "周六", "周日"];
+  const DAY_MAP = { "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "日": 7, "天": 7,
+    "1": 1, "2": 2, "3": 3, "4": 4, "5": 5, "6": 6, "7": 7, "mon": 1, "tue": 2, "wed": 3, "thu": 4, "fri": 5, "sat": 6, "sun": 7 };
+
+  /* ---------- 课程表解析（CSV / JSON / 文本） ---------- */
+  function lineToCells(line) {
+    let cells = line.split(/[,，\t]+/).map((s) => s.trim());
+    if (cells.length <= 1) cells = line.split(/\s{2,}|\s+/).map((s) => s.trim());
+    return cells.filter(Boolean);
+  }
+  function parseDay(str) {
+    if (!str) return null;
+    const s = String(str).trim();
+    for (const k in DAY_MAP) if (s.includes(k)) return DAY_MAP[k];
+    const m = s.match(/([1-7])/); if (m) return Number(m[1]);
+    return null;
+  }
+  function parsePeriod(str) {
+    if (str == null) return null;
+    const s = String(str).trim();
+    const m = s.match(/第?\s*(\d{1,2})\s*节?/);
+    if (m) return Number(m[1]);
+    if (/^\d{1,2}$/.test(s)) return Number(s);
+    return null;
+  }
+  function mapObj(o) {
+    if (!o || typeof o !== "object") return null;
+    const get = (...keys) => { for (const k of keys) { if (o[k] != null && o[k] !== "") return o[k]; } return ""; };
+    const day = parseDay(get("day", "星期", "周几", "周", "weekday")) ;
+    const period = parsePeriod(get("period", "节次", "节", "lesson"));
+    const subject = get("subject", "课程", "科目", "course", "name");
+    if (!day || !period || !subject) return null;
+    return { id: uid(), day, period, subject, location: get("location", "地点", "room"), cls: get("cls", "班级", "班", "class") };
+  }
+  function mapRow(cells) {
+    if (cells.length < 3) return null;
+    let day = parseDay(cells[0]);
+    let period = parsePeriod(cells[1]);
+    // 优先按位置解析：星期 · 节次 · 课程 · 地点 · 班级
+    if (day && period) {
+      return { id: uid(), day, period, subject: cells[2] || "", location: cells[3] || "", cls: cells[4] || "" };
+    }
+    // 兜底：在行内任意位置找星期和节次
+    const di = cells.findIndex((c) => parseDay(c) != null);
+    const pi = cells.findIndex((c) => parsePeriod(c) != null);
+    if (di < 0 || pi < 0) return null;
+    day = parseDay(cells[di]); period = parsePeriod(cells[pi]);
+    const used = new Set([di, pi]);
+    const rest = cells.map((c, i) => (used.has(i) ? null : c)).filter(Boolean);
+    const subject = rest.find((c) => isNaN(Number(c))) || rest[0] || "";
+    const rem = rest.filter((c) => c !== subject);
+    return { id: uid(), day, period, subject, location: rem[0] || "", cls: rem[1] || "" };
+  }
+  function looksLikeHeader(cells) {
+    const h = cells.join("").toLowerCase();
+    return /星期|周几|节次|课程|科目|地点|班级|day|period|subject|course/.test(h) && parsePeriod(cells[1]) == null;
+  }
+  function parseSchedule(text) {
+    text = (text || "").trim();
+    if (!text) return [];
+    const lines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    return lines.flatMap((line) => {
+      if (line[0] === "[" || line[0] === "{") {
+        try {
+          const v = JSON.parse(line);
+          if (Array.isArray(v)) return v.map(mapObj).filter(Boolean);
+          if (v && typeof v === "object") return [mapObj(v)].filter(Boolean);
+          return [];
+        } catch (e) {}
+      }
+      const cells = lineToCells(line);
+      if (looksLikeHeader(cells)) return [];
+      const row = mapRow(cells);
+      return row ? [row] : [];
+    });
+  }
+
+  function importSchedule() {
+    const body = `
+      <div class="field">
+        <label>粘贴课程表（支持 <b>CSV / JSON / 纯文本</b>，自动识别）</label>
+        <textarea id="impText" rows="8" placeholder='示例（任选一种）：
+周一,第1节,数学,高三(2)班,教学楼301
+周二 第3节 英语 高一(1) 语音室
+
+或 JSON：
+[{"day":"周三","period":2,"subject":"物理","cls":"高三(2)"}]'></textarea>
+        <div class="hint">列顺序建议：星期 · 节次 · 课程 · 地点 · 班级。带表头也可识别。</div>
+      </div>
+      <div class="field"><label>导入方式</label>
+        <select id="impMode"><option value="append">追加（保留现有）</option><option value="replace">替换（清空后导入）</option></select>
+      </div>
+      <div id="impPreview" class="field"></div>`;
+    WB.openModal({
+      title: "导入课程表",
+      body,
+      footer: `<button class="btn" data-close>取消</button><button class="btn" id="impPreviewBtn">预览解析</button><button class="btn primary" id="impOkBtn" disabled>确认导入</button>`,
+      onMount(dlg) {
+        let parsed = [];
+        const preview = () => {
+          parsed = parseSchedule(dlg.querySelector("#impText").value);
+          const pv = dlg.querySelector("#impPreview");
+          if (!parsed.length) { pv.innerHTML = `<div class="empty-state">未解析出课程，请检查格式。</div>`; dlg.querySelector("#impOkBtn").disabled = true; return; }
+          pv.innerHTML = `<div class="pill" style="margin-bottom:8px">共解析 ${parsed.length} 节课</div>
+            <div class="table-wrap"><table class="grid-table"><tr><th>星期</th><th>节次</th><th>课程</th><th>班级</th><th>地点</th></tr>
+            ${parsed.slice(0, 12).map((c) => `<tr><td>${DAYS[c.day - 1]}</td><td>第${c.period}节</td><td class="cell-subject">${escapeHtml(c.subject)}</td><td>${escapeHtml(c.cls)}</td><td>${escapeHtml(c.location)}</td></tr>`).join("")}
+            ${parsed.length > 12 ? `<tr><td colspan="5" class="cell-empty">…还有 ${parsed.length - 12} 节</td></tr>` : ""}
+            </table></div>`;
+          dlg.querySelector("#impOkBtn").disabled = false;
+        };
+        dlg.querySelector("#impPreviewBtn").onclick = preview;
+        dlg.querySelector("#impOkBtn").onclick = () => {
+          if (!parsed.length) return;
+          if (dlg.querySelector("#impMode").value === "replace") state.work.schedule = [];
+          state.work.schedule.push(...parsed);
+          save();
+          rerender();
+          dlg.close();
+          toast(`已导入 ${parsed.length} 节课`);
+        };
+      },
+    });
+  }
+
+  function addCourse() {
+    formModal({
+      title: "添加课程", submitText: "添加", values: { day: 1, period: 1 },
+      fields: [
+        { name: "day", label: "星期", type: "select", options: DAYS.map((d, i) => [i + 1, d]) },
+        { name: "period", label: "节次", type: "number", step: "1", required: true },
+        { name: "subject", label: "课程", type: "text", required: true },
+        { name: "cls", label: "班级", type: "text" },
+        { name: "location", label: "地点", type: "text" },
+      ],
+      onSubmit: (d) => { state.work.schedule.push({ id: uid(), day: Number(d.day), period: Number(d.period), subject: d.subject, cls: d.cls, location: d.location }); save(); rerender(); toast("课程已添加"); },
+    });
+  }
+  function editCourse(c) {
+    formModal({
+      title: "编辑课程", submitText: "保存", values: c,
+      fields: [
+        { name: "day", label: "星期", type: "select", options: DAYS.map((d, i) => [i + 1, d]) },
+        { name: "period", label: "节次", type: "number", step: "1", required: true },
+        { name: "subject", label: "课程", type: "text", required: true },
+        { name: "cls", label: "班级", type: "text" },
+        { name: "location", label: "地点", type: "text" },
+      ],
+      onSubmit: (d) => { Object.assign(c, { day: Number(d.day), period: Number(d.period), subject: d.subject, cls: d.cls, location: d.location }); save(); rerender(); toast("已保存"); },
+    });
+  }
+
+  /* ---------- 备课 ---------- */
+  function addPrep() {
+    formModal({
+      title: "添加备课", submitText: "添加", values: { status: "todo" },
+      fields: [
+        { name: "subject", label: "学科", type: "text", required: true },
+        { name: "grade", label: "年级 / 班级", type: "text" },
+        { name: "topic", label: "课题", type: "text", required: true },
+        { name: "status", label: "状态", type: "select", options: [["todo", "未开始"], ["doing", "进行中"], ["done", "已完成"]] },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注 / 思路", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { state.work.prep.push({ id: uid(), ...d }); save(); rerender(); toast("备课已添加"); },
+    });
+  }
+  /* ---------- 教研赛事 ---------- */
+  function addEvent() {
+    formModal({
+      title: "添加教研赛事", submitText: "添加", values: { status: "todo" },
+      fields: [
+        { name: "name", label: "赛事名称", type: "text", required: true },
+        { name: "type", label: "类型", type: "text", placeholder: "如：优质课比赛 / 微课 / 论文" },
+        { name: "status", label: "状态", type: "select", options: [["todo", "未开始"], ["doing", "进行中"], ["done", "已完成"]] },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { state.work.events.push({ id: uid(), ...d }); save(); rerender(); toast("赛事已添加"); },
+    });
+  }
+  /* ---------- 作业检查 ---------- */
+  function addHomework() {
+    formModal({
+      title: "添加作业检查", submitText: "添加", values: { total: 0, checked: 0 },
+      fields: [
+        { name: "cls", label: "班级", type: "text", required: true },
+        { name: "assignment", label: "作业内容", type: "text", required: true },
+        { name: "total", label: "应交人数", type: "number", step: "1" },
+        { name: "checked", label: "已批改人数", type: "number", step: "1" },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注", type: "textarea", rows: 2 },
+      ],
+      onSubmit: (d) => { d.total = Number(d.total) || 0; d.checked = Number(d.checked) || 0; state.work.homework.push({ id: uid(), ...d }); save(); rerender(); toast("作业已添加"); },
+    });
+  }
+
+  function rerender() {
+    const body = $("#moduleBody");
+    if (body && WB.current === "work") render(body, $("#moduleActions"));
+  }
+
+  /* ---------- 渲染 ---------- */
+  function render(body, actions) {
+    actions.innerHTML = `
+      <button class="btn primary" id="impBtn">⤓ 导入课表</button>
+      <button class="btn" id="addCourseBtn">＋ 课程</button>`;
+    $("#impBtn").onclick = importSchedule;
+    $("#addCourseBtn").onclick = addCourse;
+
+    body.innerHTML = `
+      <div class="section">
+        <h3>🗓 课程表 <span class="count">${state.work.schedule.length} 节</span></h3>
+        ${scheduleTable()}
+      </div>
+
+      <div class="section">
+        <h3>📝 备课 <span class="count">${state.work.prep.length}</span></h3>
+        ${listSection(state.work.prep, prepCard, "还没有备课计划，点下方按钮添加。", "addPrepBtn", "＋ 备课")}
+      </div>
+
+      <div class="section">
+        <h3>🏆 教研赛事 <span class="count">${state.work.events.length}</span></h3>
+        ${listSection(state.work.events, eventCard, "还没有教研赛事安排。", "addEventBtn", "＋ 赛事")}
+      </div>
+
+      <div class="section">
+        <h3>✅ 作业检查 <span class="count">${state.work.homework.length}</span></h3>
+        ${listSection(state.work.homework, hwCard, "还没有作业检查任务。", "addHwBtn", "＋ 作业检查")}
+      </div>`;
+
+    $("#addPrepBtn").onclick = addPrep;
+    $("#addEventBtn").onclick = addEvent;
+    $("#addHwBtn").onclick = addHomework;
+    bindCourse();
+    bindList(state.work.prep, prepCard, (o) => addTodo(`备课：${o.topic}（${o.subject}）`, "work", o.id), editPrep, (o) => { state.work.prep = state.work.prep.filter((x) => x.id !== o.id); save(); rerender(); });
+    bindList(state.work.events, eventCard, (o) => addTodo(`赛事：${o.name}`, "work", o.id), editEvent, (o) => { state.work.events = state.work.events.filter((x) => x.id !== o.id); save(); rerender(); });
+    bindList(state.work.homework, hwCard, (o) => addTodo(`批改：${o.assignment}（${o.cls}）`, "work", o.id), editHomework, (o) => { state.work.homework = state.work.homework.filter((x) => x.id !== o.id); save(); rerender(); });
+  }
+
+  function scheduleTable() {
+    if (!state.work.schedule.length) return `<div class="empty-state">课程表为空，点击“导入课表”或“＋ 课程”添加。</div>`;
+    const maxP = Math.max(...state.work.schedule.map((c) => c.period));
+    let rows = "";
+    for (let p = 1; p <= maxP; p++) {
+      let cells = `<th class="period-col">第${p}节</th>`;
+      for (let d = 1; d <= 7; d++) {
+        const c = state.work.schedule.find((x) => x.day === d && x.period === p);
+        cells += c
+          ? `<td class="cell-sub" data-cid="${c.id}"><div class="cell-subject">${escapeHtml(c.subject)}</div>${c.cls ? `<div class="cell-empty">${escapeHtml(c.cls)}</div>` : ""}${c.location ? `<div class="cell-empty">${escapeHtml(c.location)}</div>` : ""}</td>`
+          : `<td class="cell-empty">—</td>`;
+      }
+      rows += `<tr>${cells}</tr>`;
+    }
+    return `<div class="table-wrap"><table class="grid-table"><tr><th class="period-col">节次</th>${DAYS.map((d) => `<th>${d}</th>`).join("")}</tr>${rows}</table></div>`;
+  }
+  function bindCourse() {
+    $$(".cell-sub[data-cid]").forEach((td) => {
+      td.style.cursor = "pointer";
+      const c = state.work.schedule.find((x) => x.id === td.dataset.cid);
+      td.onclick = () => WB.openModal({
+        title: "课程详情",
+        body: `<div class="field"><label>课程</label><div class="pill">${escapeHtml(c.subject)}</div></div>
+          <div class="field"><label>时间</label><div class="pill">${DAYS[c.day - 1]} 第${c.period}节</div></div>
+          ${c.cls ? `<div class="field"><label>班级</label><div class="pill">${escapeHtml(c.cls)}</div></div>` : ""}
+          ${c.location ? `<div class="field"><label>地点</label><div class="pill">${escapeHtml(c.location)}</div></div>` : ""}`,
+        footer: `<button class="btn" data-close>关闭</button><button class="btn" id="cTodo">＋待办</button><button class="btn" id="cEdit">编辑</button><button class="btn danger" id="cDel">删除</button>`,
+        onMount(dlg) {
+          dlg.querySelector("#cTodo").onclick = () => { addTodo(`上课：${c.subject}（${DAYS[c.day - 1]}第${c.period}节）`, "work", c.id); dlg.close(); };
+          dlg.querySelector("#cEdit").onclick = () => { dlg.close(); editCourse(c); };
+          dlg.querySelector("#cDel").onclick = () => confirmModal({ title: "删除课程", message: "确定删除该课程吗？", danger: true, confirmText: "删除", onConfirm: () => { state.work.schedule = state.work.schedule.filter((x) => x.id !== c.id); save(); rerender(); dlg.close(); } });
+        },
+      });
+    });
+  }
+
+  function listSection(arr, cardFn, emptyText, addId, addText) {
+    if (!arr.length) return `<div class="empty-state">${emptyText}</div><div style="margin-top:12px"><button class="btn primary" id="${addId}">${addText}</button></div>`;
+    return `<div class="grid">${arr.map(cardFn).join("")}</div><div style="margin-top:14px"><button class="btn primary" id="${addId}">${addText}</button></div>`;
+  }
+
+  const STATUS = { todo: ["未开始", "general"], doing: ["进行中", "learning"], done: ["已完成", "life"] };
+
+  function prepCard(o) {
+    const [sl, sc] = STATUS[o.status] || STATUS.todo;
+    return `<div class="card" data-id="${o.id}">
+      <div class="card-title">${escapeHtml(o.topic)}</div>
+      <div class="card-sub">${escapeHtml(o.subject)}${o.grade ? " · " + escapeHtml(o.grade) : ""}</div>
+      <div class="card-meta"><span class="tag ${sc}">${sl}</span>${o.deadline ? `<span class="pill">截止 ${fmtDateCN(o.deadline)}</span>` : ""}</div>
+      ${o.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(o.note)}</div>` : ""}
+      ${cardActions()}
+    </div>`;
+  }
+  function eventCard(o) {
+    const [sl, sc] = STATUS[o.status] || STATUS.todo;
+    return `<div class="card" data-id="${o.id}">
+      <div class="card-title">${escapeHtml(o.name)}</div>
+      <div class="card-sub">${o.type ? escapeHtml(o.type) : "教研赛事"}</div>
+      <div class="card-meta"><span class="tag ${sc}">${sl}</span>${o.deadline ? `<span class="pill">截止 ${fmtDateCN(o.deadline)}</span>` : ""}</div>
+      ${o.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(o.note)}</div>` : ""}
+      ${cardActions()}
+    </div>`;
+  }
+  function hwCard(o) {
+    const pct = o.total ? Math.round((o.checked / o.total) * 100) : 0;
+    return `<div class="card" data-id="${o.id}">
+      <div class="card-title">${escapeHtml(o.assignment)}</div>
+      <div class="card-sub">${escapeHtml(o.cls)}</div>
+      <div class="progress"><span style="width:${pct}%"></span></div>
+      <div class="progress-label">已批改 ${o.checked || 0} / ${o.total || 0}（${pct}%）${o.deadline ? "　截止 " + fmtDateCN(o.deadline) : ""}</div>
+      ${o.note ? `<div class="card-sub" style="white-space:pre-wrap;margin-top:6px">${escapeHtml(o.note)}</div>` : ""}
+      ${cardActions()}
+    </div>`;
+  }
+  function cardActions() {
+    return `<div class="card-actions"><button class="btn sm" data-act="todo">＋待办</button><button class="btn sm" data-act="edit">编辑</button><button class="btn sm danger" data-act="del">删除</button></div>`;
+  }
+
+  function bindList(arr, cardFn, onTodo, onEdit, onDel) {
+    arr.forEach((o) => {
+      const card = $(`.card[data-id="${o.id}"]`);
+      if (!card) return;
+      card.querySelector('[data-act="todo"]').onclick = () => onTodo(o);
+      card.querySelector('[data-act="edit"]').onclick = () => onEdit(o);
+      card.querySelector('[data-act="del"]').onclick = () => confirmModal({ title: "删除", message: "确定删除该项吗？", danger: true, confirmText: "删除", onConfirm: onDel });
+    });
+  }
+
+  function editPrep(o) {
+    formModal({ title: "编辑备课", submitText: "保存", values: o,
+      fields: [
+        { name: "subject", label: "学科", type: "text", required: true },
+        { name: "grade", label: "年级 / 班级", type: "text" },
+        { name: "topic", label: "课题", type: "text", required: true },
+        { name: "status", label: "状态", type: "select", options: [["todo", "未开始"], ["doing", "进行中"], ["done", "已完成"]] },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注 / 思路", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { Object.assign(o, d); save(); rerender(); toast("已保存"); } });
+  }
+  function editEvent(o) {
+    formModal({ title: "编辑教研赛事", submitText: "保存", values: o,
+      fields: [
+        { name: "name", label: "赛事名称", type: "text", required: true },
+        { name: "type", label: "类型", type: "text" },
+        { name: "status", label: "状态", type: "select", options: [["todo", "未开始"], ["doing", "进行中"], ["done", "已完成"]] },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { Object.assign(o, d); save(); rerender(); toast("已保存"); } });
+  }
+  function editHomework(o) {
+    formModal({ title: "编辑作业检查", submitText: "保存", values: o,
+      fields: [
+        { name: "cls", label: "班级", type: "text", required: true },
+        { name: "assignment", label: "作业内容", type: "text", required: true },
+        { name: "total", label: "应交人数", type: "number", step: "1" },
+        { name: "checked", label: "已批改人数", type: "number", step: "1" },
+        { name: "deadline", label: "截止日期", type: "date" },
+        { name: "note", label: "备注", type: "textarea", rows: 2 },
+      ],
+      onSubmit: (d) => { d.total = Number(d.total) || 0; d.checked = Number(d.checked) || 0; Object.assign(o, d); save(); rerender(); toast("已保存"); } });
+  }
+
+  WB.registerModule("work", {
+    title: "工作",
+    desc: "课程表导入 · 备课 · 教研赛事 · 作业检查",
+    render,
+  });
+})();
+
+</script>
+  <script>
+/* ============================================================
+   生活模块：心情 · 今天状态 · 饮食 · 运动 · 播客 · 记账
+   ============================================================ */
+(function () {
+  const WB = window.WB;
+  const { state, save, $, $$, uid, escapeHtml, fmtDateCN, todayStr, addTodo, formModal, confirmModal, toast, fmtMoney } = WB;
+
+  const MOODS = [
+    { e: "🥰", l: "愉悦" }, { e: "😄", l: "开心" }, { e: "🙂", l: "还行" },
+    { e: "😐", l: "平静" }, { e: "😴", l: "疲惫" }, { e: "😟", l: "焦虑" },
+    { e: "😢", l: "难过" }, { e: "😡", l: "生气" },
+  ];
+  const ENERGY = ["", "⚡ 很差", "⚡⚡ 偏弱", "⚡⚡⚡ 一般", "⚡⚡⚡⚡ 不错", "⚡⚡⚡⚡⚡ 充沛"];
+
+  /* ---------- 心情 ---------- */
+  function addMood() {
+    const body = `
+      <div class="field"><label>选择心情</label>
+        <div id="moodPick" style="display:flex;gap:8px;flex-wrap:wrap">
+          ${MOODS.map((m) => `<button type="button" class="btn sm mood-opt" data-e="${m.e}" data-l="${m.l}">${m.e} ${m.l}</button>`).join("")}
+        </div>
+        <input type="hidden" id="moodEmoji" name="emoji"><input type="hidden" id="moodLabel" name="label">
+      </div>
+      <div class="field"><label>日期</label><input type="date" id="moodDate" value="${todayStr()}"></div>
+      <div class="field"><label>备注</label><textarea id="moodNote" rows="3" placeholder="今天发生了什么？"></textarea></div>`;
+    WB.openModal({
+      title: "记录心情",
+      body, footer: `<button class="btn" data-close>取消</button><button class="btn primary" id="moodSave">保存</button>`,
+      onMount(dlg) {
+        let picked = null;
+        dlg.querySelectorAll(".mood-opt").forEach((b) => b.onclick = () => {
+          dlg.querySelectorAll(".mood-opt").forEach((x) => x.classList.remove("primary"));
+          b.classList.add("primary"); picked = b;
+          dlg.querySelector("#moodEmoji").value = b.dataset.e;
+          dlg.querySelector("#moodLabel").value = b.dataset.l;
+        });
+        dlg.querySelector("#moodSave").onclick = () => {
+          if (!picked) { toast("请选择一个心情"); return; }
+          state.life.moods.push({ id: uid(), emoji: picked.dataset.e, label: picked.dataset.l, date: dlg.querySelector("#moodDate").value || todayStr(), note: dlg.querySelector("#moodNote").value });
+          save(); rerender(); dlg.close(); toast("心情已记录");
+        };
+      },
+    });
+  }
+
+  /* ---------- 今天状态 ---------- */
+  function addStatus() {
+    formModal({
+      title: "记录今天状态", submitText: "保存", values: { date: todayStr(), energy: 3 },
+      fields: [
+        { name: "date", label: "日期", type: "date" },
+        { name: "energy", label: "精力水平", type: "select", options: ENERGY.map((l, i) => [i, l || "未填"]).slice(1) },
+        { name: "sleep", label: "睡眠时长（小时）", type: "number", step: "0.5", placeholder: "如 7.5" },
+        { name: "mood", label: "整体心情", type: "select", options: MOODS.map((m) => [m.e, m.e + " " + m.l]) },
+        { name: "note", label: "备注", type: "textarea", rows: 2 },
+      ],
+      onSubmit: (d) => { state.life.status.push({ id: uid(), date: d.date, energy: Number(d.energy), sleep: d.sleep ? Number(d.sleep) : null, mood: d.mood, note: d.note }); save(); rerender(); toast("已记录"); },
+    });
+  }
+
+  /* ---------- 饮食 ---------- */
+  function addDiet() {
+    formModal({
+      title: "记录饮食", submitText: "保存", values: { date: todayStr(), type: "早餐" },
+      fields: [
+        { name: "date", label: "日期", type: "date" },
+        { name: "type", label: "餐次", type: "select", options: [["早餐", "早餐"], ["午餐", "午餐"], ["晚餐", "晚餐"], ["加餐", "加餐"], ["饮水", "饮水"]] },
+        { name: "desc", label: "吃了什么", type: "text", required: true, placeholder: "如：番茄牛腩 + 米饭" },
+        { name: "kcal", label: "热量（kcal，可选）", type: "number", step: "1" },
+        { name: "note", label: "备注", type: "textarea", rows: 2 },
+      ],
+      onSubmit: (d) => { state.life.diet.push({ id: uid(), date: d.date, type: d.type, desc: d.desc, kcal: d.kcal ? Number(d.kcal) : null, note: d.note }); save(); rerender(); toast("已记录"); },
+    });
+  }
+
+  /* ---------- 运动 ---------- */
+  function addExercise() {
+    formModal({
+      title: "记录运动", submitText: "保存", values: { date: todayStr() },
+      fields: [
+        { name: "date", label: "日期", type: "date" },
+        { name: "type", label: "运动项目", type: "text", required: true, placeholder: "如：跑步 / 瑜伽 / 游泳" },
+        { name: "duration", label: "时长（分钟）", type: "number", step: "1" },
+        { name: "kcal", label: "消耗（kcal，可选）", type: "number", step: "1" },
+        { name: "note", label: "备注 / 感受", type: "textarea", rows: 2 },
+      ],
+      onSubmit: (d) => { state.life.exercise.push({ id: uid(), date: d.date, type: d.type, duration: d.duration ? Number(d.duration) : null, kcal: d.kcal ? Number(d.kcal) : null, note: d.note }); save(); rerender(); toast("已记录"); },
+    });
+  }
+
+  /* ---------- 播客 ---------- */
+  function addPodcast() {
+    formModal({
+      title: "记录播客", submitText: "保存", values: { date: todayStr() },
+      fields: [
+        { name: "date", label: "日期", type: "date" },
+        { name: "name", label: "播客 / 节目", type: "text", required: true },
+        { name: "ep", label: "单集标题", type: "text" },
+        { name: "duration", label: "时长（分钟，可选）", type: "number", step: "1" },
+        { name: "note", label: "笔记 / 收获", type: "textarea", rows: 3 },
+      ],
+      onSubmit: (d) => { state.life.podcasts.push({ id: uid(), date: d.date, name: d.name, ep: d.ep, duration: d.duration ? Number(d.duration) : null, note: d.note }); save(); rerender(); toast("已记录"); },
+    });
+  }
+
+  /* ---------- 财务记账 ---------- */
+  function addFinance() {
+    const body = `
+      <div class="field"><label>类型</label>
+        <div style="display:flex;gap:8px">
+          <button type="button" class="btn sm fin-type primary" data-t="out">💸 支出</button>
+          <button type="button" class="btn sm fin-type" data-t="in">💰 收入</button>
+        </div>
+        <input type="hidden" id="finType" value="out">
+      </div>
+      <div class="field-row">
+        <div class="field"><label>金额</label><input type="number" id="finAmount" step="0.01" placeholder="0.00"></div>
+        <div class="field"><label>日期</label><input type="date" id="finDate" value="${todayStr()}"></div>
+      </div>
+      <div class="field"><label>分类</label><input type="text" id="finCat" placeholder="如：餐饮 / 交通 / 工资"></div>
+      <div class="field"><label>备注</label><textarea id="finNote" rows="2" placeholder="说明（可选）"></textarea></div>`;
+    WB.openModal({
+      title: "记一笔",
+      body, footer: `<button class="btn" data-close>取消</button><button class="btn primary" id="finSave">保存</button>`,
+      onMount(dlg) {
+        dlg.querySelectorAll(".fin-type").forEach((b) => b.onclick = () => {
+          dlg.querySelectorAll(".fin-type").forEach((x) => x.classList.remove("primary"));
+          b.classList.add("primary"); dlg.querySelector("#finType").value = b.dataset.t;
+        });
+        dlg.querySelector("#finSave").onclick = () => {
+          const amount = parseFloat(dlg.querySelector("#finAmount").value);
+          if (!amount || amount <= 0) { toast("请输入有效金额"); return; }
+          state.life.finance.transactions.push({
+            id: uid(), type: dlg.querySelector("#finType").value, amount,
+            category: dlg.querySelector("#finCat").value, note: dlg.querySelector("#finNote").value,
+            date: dlg.querySelector("#finDate").value || todayStr(),
+          });
+          save(); rerender(); dlg.close(); toast("已记账");
+        };
+      },
+    });
+  }
+
+  function rerender() {
+    const body = $("#moduleBody");
+    if (body && WB.current === "life") render(body, $("#moduleActions"));
+  }
+
+  /* ---------- 渲染 ---------- */
+  function render(body, actions) {
+    actions.innerHTML = `<button class="btn primary" id="lifeAddBtn">＋ 快速记录</button>`;
+    $("#lifeAddBtn").onclick = addMood;
+
+    const t = state.life;
+    const tx = t.finance.transactions;
+    const income = tx.filter((x) => x.type === "in").reduce((a, x) => a + x.amount, 0);
+    const expense = tx.filter((x) => x.type === "out").reduce((a, x) => a + x.amount, 0);
+
+    body.innerHTML = `
+      <div class="section">
+        <h3>😊 心情 <span class="count">${t.moods.length}</span></h3>
+        ${t.moods.length ? `<div class="mood-grid">${t.moods.slice().reverse().map(moodCard).join("")}</div>` : emptyBox("还没有心情记录。")}
+        <div style="margin-top:12px"><button class="btn" id="addMoodBtn">＋ 记录心情</button></div>
+      </div>
+
+      <div class="section">
+        <h3>📅 今天状态 <span class="count">${t.status.length}</span></h3>
+        ${t.status.length ? `<div class="mood-grid">${t.status.slice().reverse().map(statusCard).join("")}</div>` : emptyBox("记录一下今天的状态吧。")}
+        <div style="margin-top:12px"><button class="btn" id="addStatusBtn">＋ 今天状态</button></div>
+      </div>
+
+      <div class="section">
+        <h3>🍱 饮食 <span class="count">${t.diet.length}</span></h3>
+        ${t.diet.length ? `<div class="grid">${t.diet.slice().reverse().map(dietCard).join("")}</div>` : emptyBox("今天吃了什么？")}
+        <div style="margin-top:12px"><button class="btn" id="addDietBtn">＋ 饮食</button></div>
+      </div>
+
+      <div class="section">
+        <h3>🏃 运动 <span class="count">${t.exercise.length}</span></h3>
+        ${t.exercise.length ? `<div class="grid">${t.exercise.slice().reverse().map(exCard).join("")}</div>` : emptyBox("动起来，记录一次运动。")}
+        <div style="margin-top:12px"><button class="btn" id="addExBtn">＋ 运动</button></div>
+      </div>
+
+      <div class="section">
+        <h3>🎧 播客 <span class="count">${t.podcasts.length}</span></h3>
+        ${t.podcasts.length ? `<div class="grid">${t.podcasts.slice().reverse().map(podCard).join("")}</div>` : emptyBox("听了什么有意思的播客？")}
+        <div style="margin-top:12px"><button class="btn" id="addPodBtn">＋ 播客</button></div>
+      </div>
+
+      <div class="section">
+        <h3>💰 财务状况 <span class="count">${tx.length} 笔</span></h3>
+        <div class="fin-summary">
+          <div class="fin-card"><div class="fin-label">总收入</div><div class="fin-value income">¥${fmtMoney(income)}</div></div>
+          <div class="fin-card"><div class="fin-label">总支出</div><div class="fin-value expense">¥${fmtMoney(expense)}</div></div>
+          <div class="fin-card"><div class="fin-label">结余</div><div class="fin-value">¥${fmtMoney(income - expense)}</div></div>
+        </div>
+        ${tx.length ? `<div class="table-wrap"><table class="grid-table"><tr><th>日期</th><th>类型</th><th>分类</th><th>金额</th><th>备注</th><th></th></tr>${tx.slice().reverse().map(txRow).join("")}</table></div>` : emptyBox("还没有记账记录。")}
+        <div style="margin-top:12px"><button class="btn primary" id="addFinBtn">＋ 记一笔</button></div>
+      </div>`;
+
+    $("#addMoodBtn").onclick = addMood;
+    $("#addStatusBtn").onclick = addStatus;
+    $("#addDietBtn").onclick = addDiet;
+    $("#addExBtn").onclick = addExercise;
+    $("#addPodBtn").onclick = addPodcast;
+    $("#addFinBtn").onclick = addFinance;
+    bindSimple(t.moods);
+    bindSimple(t.status);
+    bindSimple(t.diet);
+    bindSimple(t.exercise);
+    bindSimple(t.podcasts);
+    bindFinance();
+  }
+
+  function emptyBox(txt) { return `<div class="empty-state">${txt}</div>`; }
+
+  function moodCard(m) {
+    return `<div class="mood-card" data-id="${m.id}">
+      <div class="mood-emoji">${m.emoji}</div>
+      <div class="card-sub">${m.label}</div>
+      ${m.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(m.note)}</div>` : ""}
+      <div class="mood-date">${fmtDateCN(m.date)} ${delBtn()}</div>
+    </div>`;
+  }
+  function statusCard(s) {
+    return `<div class="mood-card" data-id="${s.id}">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <strong>${fmtDateCN(s.date)}</strong>${delBtn()}
+      </div>
+      <div class="card-meta" style="margin-top:8px">
+        <span class="pill">精力 ${ENERGY[s.energy] || "—"}</span>
+        ${s.sleep ? `<span class="pill">睡眠 ${s.sleep}h</span>` : ""}
+        ${s.mood ? `<span class="pill">${s.mood}</span>` : ""}
+      </div>
+      ${s.note ? `<div class="card-sub" style="white-space:pre-wrap;margin-top:6px">${escapeHtml(s.note)}</div>` : ""}
+    </div>`;
+  }
+  function dietCard(d) {
+    return `<div class="card" data-id="${d.id}">
+      <div class="card-meta"><span class="tag life">${escapeHtml(d.type)}</span>${d.kcal ? `<span class="pill">${d.kcal} kcal</span>` : ""}<span style="margin-left:auto">${fmtDateCN(d.date)}</span></div>
+      <div class="card-title" style="font-size:14px">${escapeHtml(d.desc)}</div>
+      ${d.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(d.note)}</div>` : ""}
+      <div class="card-actions">${delBtn("sm")}</div>
+    </div>`;
+  }
+  function exCard(e) {
+    return `<div class="card" data-id="${e.id}">
+      <div class="card-title">${escapeHtml(e.type)}</div>
+      <div class="card-meta"><span class="pill">${e.duration || 0} 分钟</span>${e.kcal ? `<span class="pill">${e.kcal} kcal</span>` : ""}<span style="margin-left:auto">${fmtDateCN(e.date)}</span></div>
+      ${e.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(e.note)}</div>` : ""}
+      <div class="card-actions">${addTodoBtn("运动：" + e.type, "life", e.id)}${delBtn("sm")}</div>
+    </div>`;
+  }
+  function podCard(p) {
+    return `<div class="card" data-id="${p.id}">
+      <div class="card-title">${escapeHtml(p.name)}</div>
+      <div class="card-sub">${p.ep ? escapeHtml(p.ep) : "单集"}</div>
+      <div class="card-meta">${p.duration ? `<span class="pill">${p.duration} 分钟</span>` : ""}<span style="margin-left:auto">${fmtDateCN(p.date)}</span></div>
+      ${p.note ? `<div class="card-sub" style="white-space:pre-wrap">${escapeHtml(p.note)}</div>` : ""}
+      <div class="card-actions">${addTodoBtn("听播客：" + p.name, "life", p.id)}${delBtn("sm")}</div>
+    </div>`;
+  }
+  function txRow(x) {
+    return `<tr data-tid="${x.id}">
+      <td>${fmtDateCN(x.date)}</td>
+      <td>${x.type === "in" ? "💰 收入" : "💸 支出"}</td>
+      <td>${escapeHtml(x.category || "—")}</td>
+      <td class="${x.type === "in" ? "fin-value income" : "fin-value expense"}" style="font-weight:600">${x.type === "in" ? "+" : "-"}¥${fmtMoney(x.amount)}</td>
+      <td style="text-align:left">${escapeHtml(x.note || "")}</td>
+      <td><button class="todo-del" data-del="${x.id}" title="删除">🗑</button></td>
+    </tr>`;
+  }
+
+  function delBtn(cls) { return `<button class="todo-del ${cls || ""}" data-del="1" style="opacity:.55" title="删除">🗑</button>`; }
+  function addTodoBtn(text) { return `<button class="btn sm" data-todo="1" data-todo-text="${escapeHtml(text)}">＋待办</button>`; }
+
+  function bindSimple(arr) {
+    arr.forEach((o) => {
+      const card = $(`.card[data-id="${o.id}"], .mood-card[data-id="${o.id}"]`);
+      if (!card) return;
+      const del = card.querySelector("[data-del]");
+      if (del) del.onclick = () => confirmModal({ title: "删除", message: "确定删除该记录吗？", danger: true, confirmText: "删除", onConfirm: () => { arr.splice(arr.indexOf(o), 1); save(); rerender(); } });
+      const todo = card.querySelector("[data-todo]");
+      if (todo) todo.onclick = () => addTodo(todo.dataset.todoText, "life", o.id);
+    });
+  }
+
+  function bindFinance() {
+    $$("[data-tid]").forEach((tr) => {
+      tr.querySelector("[data-del]").onclick = () =>
+        confirmModal({ title: "删除账目", message: "确定删除这笔记录吗？", danger: true, confirmText: "删除",
+          onConfirm: () => { state.life.finance.transactions = state.life.finance.transactions.filter((x) => x.id !== tr.dataset.tid); save(); rerender(); } });
+    });
+  }
+
+  WB.registerModule("life", {
+    title: "生活",
+    desc: "心情 · 今天状态 · 饮食 · 运动 · 播客 · 记账",
+    render,
+  });
+})();
+
+</script>
+  
+</body>
+</html>

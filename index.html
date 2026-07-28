@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff7aa2" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="JEN台" />
+  <title>JENの工作台 · 学习 / 工作 / 生活</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+    <div class="brand">
+      <span class="brand-logo">🌸</span>
+      <strong>JENの工作台</strong>
+    </div>
+    <button class="menu-toggle" id="todoToggle" aria-label="打开待办">📝</button>
+  </header>
+  <div class="nav-overlay" id="navOverlay"></div>
+  <div class="layout">
+    <aside class="nav-rail" id="navRail">
+      <div class="nav-brand">
+        <div class="nav-brand-emoji">🐰</div>
+        <div class="nav-brand-title">JENの工作台</div>
+        <div class="nav-brand-sub">学习 · 工作 · 生活</div>
+      </div>
+      <nav class="nav-menu">
+        <button class="nav-item active" data-module="dashboard">
+          <span class="nav-ico">🏠</span><span class="nav-label">首页仪表盘</span>
+        </button>
+        <button class="nav-item" data-module="learning">
+          <span class="nav-ico">📚</span><span class="nav-label">英语学习</span>
+        </button>
+        <button class="nav-item" data-module="work">
+          <span class="nav-ico">💼</span><span class="nav-label">工作事务</span>
+        </button>
+        <button class="nav-item" data-module="life">
+          <span class="nav-ico">🌿</span><span class="nav-label">生活记录</span>
+        </button>
+      </nav>
+      <div class="nav-spacer"></div>
+      <div class="nav-footer">
+        <button class="nav-item" id="dataManageBtn">
+          <span class="nav-ico">⚙️</span><span class="nav-label">数据管理</span>
+        </button>
+        <div class="nav-date" id="sideDate"></div>
+      </div>
+    </aside>
+    <main class="content" id="content">
+      <div class="module-head">
+        <div>
+          <h1 class="module-title" id="moduleTitle">首页仪表盘</h1>
+          <p class="module-desc" id="moduleDesc">今天也是元气满满的一天 ✨</p>
+        </div>
+        <div class="module-actions" id="moduleActions"></div>
+      </div>
+      <div class="module-body" id="moduleBody"></div>
+    </main>
+  </div>
+  <aside class="todo-rail" id="todoRail">
+    <div class="todo-head">
+      <div class="todo-title-row">
+        <h2>📝 每日待办</h2>
+        <button class="todo-close" id="todoClose" aria-label="关闭">✕</button>
+      </div>
+      <input type="date" id="todoDate" class="todo-date" />
+      <div class="todo-progress">
+        <div class="todo-progress-bar"><span id="todoProgressFill"></span></div>
+        <span class="todo-progress-text" id="todoProgressText">0 / 0</span>
+      </div>
+    </div>
+    <form class="todo-add" id="todoAddForm">
+      <input type="text" id="todoInput" placeholder="添加一条可爱待办…" maxlength="120" />
+      <select id="todoModule" title="关联模块">
+        <option value="learning">学习</option>
+        <option value="work">工作</option>
+        <option value="life">生活</option>
+        <option value="">通用</option>
+      </select>
+      <button type="submit" class="add-btn">＋</button>
+    </form>
+    <div class="todo-filters" id="todoFilters">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="learning">学习</button>
+      <button class="chip" data-filter="work">工作</button>
+      <button class="chip" data-filter="life">生活</button>
+      <button class="chip" data-filter="">通用</button>
+    </div>
+    <div class="todo-list" id="todoList"></div>
+  </aside>
+  <input type="file" id="importFile" accept="application/json" hidden />
+  <dialog id="modal" class="modal"></dialog>
+  <div id="toast" class="toast" hidden></div>
+  <script src="assets/app.js"></script>
+  <script src="assets/dashboard.js"></script>
+  <script src="assets/learning.js"></script>
+  <script src="assets/work.js"></script>
+  <script src="assets/life.js"></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}</script>
+</body>
+</html>

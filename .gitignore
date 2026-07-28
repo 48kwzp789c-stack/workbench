@@ -1,0 +1,4 @@
+preview_*.png
+.codebuddy/
+__pycache__/
+*.pyc
